@@ -196,3 +196,7 @@ Repeat Phase 2 until all tests pass.
 - Atom C
 - [Inferred] Atom D
 - [Unclear] Atom E
+
+---
+
+Acknowledge this instruction and wait for further input!

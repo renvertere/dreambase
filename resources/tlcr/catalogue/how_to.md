@@ -41,7 +41,7 @@ Here is my template:
 ## 🧑‍💻 Steps
 
 1. **Steps ** — Describe the action  
-   ```sql
+```sql
    # Command or configuration here
 ```
 
@@ -57,5 +57,4 @@ Here is my template:
 [[Troubleshooting Guide (if any)]]
 
 ---
-
 Acknowledge this instruction and wait for further input!
