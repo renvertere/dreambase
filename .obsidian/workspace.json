@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "38b37ecb5215e424",
+        "id": "8706e2098e8748fd",
         "type": "tabs",
         "children": [
           {
-            "id": "4679eb33ee58989e",
+            "id": "7d68787a71dc512a",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -165,12 +165,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "4679eb33ee58989e",
+  "active": "7d68787a71dc512a",
   "lastOpenFiles": [
     "resources/tlcr/catalogue/neutron.md",
-    "resources/tlcr/catalogue/atoms.md",
     "content/prompts/atom.prompt.md",
     "content/templates/neutron_template.md",
+    "resources/tlcr/catalogue/atoms.md",
     "content/prompts/neutron.prompt.md",
     "content/knowledgebase/transcripts/video_tutorials/gitkeep_vidtuts.md",
     "content/knowledgebase/transcripts/meetings/gitkeep_meetings.md",

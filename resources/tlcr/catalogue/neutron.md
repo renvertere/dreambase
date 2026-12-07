@@ -104,9 +104,11 @@ Here is my template:
 > Use analogies or real-world examples where useful.
 
 ## 👁️ Whiteboard Illustration
-> If a visual would materially improve understanding, create a simple, self-contained SVG diagram, graph, or conceptual illustration to complement the explanation.
-> Embed the SVG using `![[<note-slug>-whiteboard.svg]]` (replace `<note-slug>` with the actual filename stem).
-> Omit this entire section if a visual adds no meaningful value.
+> This is the neutron's primary visual teaching aid and is mandatory.
+> Create a simple, self-contained SVG diagram, graph, or conceptual illustration that reinforces the explanation at a glance.
+> Save it as `resources/img/<note-slug>-whiteboard.svg` and embed it using the project-relative path `![[resources/img/<note-slug>-whiteboard.svg]]`.
+> Always use a project-relative path for supplied images; never rely on filename-only resolution or an absolute filesystem path.
+> The SVG must remain understandable without rereading the prose explanation.
 
 ## 🔗 Related
 - [[Related Note A]]
