@@ -97,4 +97,19 @@ A Neutron should contain only what is necessary to understand a concept, not eve
 
 ---
 
+Here is my template:
+
+## 🧠 Explanation
+> Rewrite the idea in **layman-friendly language** — clear, simple, and relatable, but not childish.
+> Use analogies or real-world examples where useful.
+
+## 👁️ Whiteboard Illustration
+> If a visual would materially improve understanding, create a simple, self-contained SVG diagram, graph, or conceptual illustration to complement the explanation.
+> Embed the SVG using `![[<note-slug>-whiteboard.svg]]` (replace `<note-slug>` with the actual filename stem).
+> Omit this entire section if a visual adds no meaningful value.
+
+## 🔗 Related
+- [[Related Note A]]
+- [[Related Note B]]
+
 Acknowledge this instruction and wait for further input!

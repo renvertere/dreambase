@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8325fa74d4da64b1",
+        "id": "38b37ecb5215e424",
         "type": "tabs",
         "children": [
           {
-            "id": "763498567f1ae21b",
+            "id": "4679eb33ee58989e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "resources/tlcr/TLCR.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "TLCR"
+              "title": "New tab"
             }
           }
         ]
@@ -169,36 +165,37 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "763498567f1ae21b",
+  "active": "4679eb33ee58989e",
   "lastOpenFiles": [
-    "README.md",
+    "resources/tlcr/catalogue/neutron.md",
     "resources/tlcr/catalogue/atoms.md",
+    "content/prompts/atom.prompt.md",
+    "content/templates/neutron_template.md",
+    "content/prompts/neutron.prompt.md",
+    "content/knowledgebase/transcripts/video_tutorials/gitkeep_vidtuts.md",
+    "content/knowledgebase/transcripts/meetings/gitkeep_meetings.md",
+    "content/knowledgebase/neutrons/gitkeep_neutrons.md",
+    "content/knowledgebase/journal_logs/gitkeep_journals.md",
+    "content/knowledgebase/how_to/gitkeep_howto.md",
+    "content/knowledgebase/atoms/gitkeep_atom.md",
+    "resources/tlcr/TLCR.md",
+    "content/knowledgebase/neutrons",
+    "README.md",
     "resources/tlcr/catalogue/web_report.md",
     "resources/tlcr/catalogue/video_to_atom.md",
     "resources/tlcr/catalogue/troubleshooting.md",
     "resources/tlcr/catalogue/t2i_schema_template.md",
     "resources/tlcr/catalogue/standard_op_proc.md",
-    "resources/tlcr/catalogue/neutron.md",
     "resources/tlcr/catalogue/meeting_transcript.md",
     "resources/tlcr/catalogue/life_and_philosophy.md",
     "resources/tlcr/catalogue/how_to.md",
-    "content/templates/neutron_template.md",
     "content/templates/atoms_template.md",
     "content/templates/wip/iso-to-sow-high.md",
     "content/templates/wip/iso-to-sow.md",
     "file:/home/rnjudas/Downloads/Brave/neutron_template.md",
     "content/templates/web_report_template.md",
-    "Untitled.md",
-    "content/prompts/llm_project_instructions.md",
-    "content/prompts/life_and_philosophy_prompt.md",
-    "content/prompts/web_report.prompt.md",
-    "resources/tlcr/TLCR.md",
-    "resources/resources/tlcr/TLCR.md",
-    "resources/resources/TLCR.md",
     "resources/resources/tlcr",
     "resources/resources",
-    "content/prompts/meeting_transcript.prompt.md",
-    "content/prompts/standard_op_proc_prompt.md",
     "resources/tlcr/catalogue",
     "resources/tlcr",
     "Pasted image 20251012181618.png",
@@ -208,7 +205,6 @@
     "resources/template_overview/breakdowns",
     "resources/template_overview",
     "resources/img/placeholder.file",
-    "Untitled",
-    "content/issues"
+    "Untitled"
   ]
 }

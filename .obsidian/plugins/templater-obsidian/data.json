@@ -4,7 +4,7 @@
   "templates_folder": "content/templates",
   "templates_pairs": [],
   "trigger_on_file_creation_mode": "folder",
-  "only_trigger_for_matching_files": false,
+  "only_trigger_for_matching_files": true,
   "auto_jump_to_cursor": false,
   "jump_to_cursor_after_file_name": false,
   "shell_path": "",
@@ -49,6 +49,10 @@
     {
       "folder": "content/issues",
       "template": "content/templates/troubleshooting_template.md"
+    },
+    {
+      "folder": "content/knowledgebase/neutrons",
+      "template": "content/templates/neutron_template.md"
     }
   ],
   "file_templates": [],
