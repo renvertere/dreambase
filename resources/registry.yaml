@@ -1,0 +1,154 @@
+# not_indexed = no corresponding resource identified; null is not an executable path.
+version: 1
+registry:
+  name: Dreambase
+  description: Template and TLCR resource registry
+base_url: https://raw.githubusercontent.com/renvertere/dreambase/main/
+templates:
+  atom:
+    name: Atom
+    description: Capture individual technical concepts.
+    aliases:
+    - atoms
+    - atomic note
+    template: content/templates/atoms_template.md
+    tlcr: resources/tlcr/catalogue/atoms.md
+    verification:
+      template: verified
+      tlcr: indexed
+  neutron:
+    name: Neutron
+    description: Build intuitive conceptual understanding.
+    aliases:
+    - neutrons
+    - pre-atom
+    template: content/templates/neutron_template.md
+    tlcr: resources/tlcr/catalogue/neutron.md
+    verification:
+      template: verified
+      tlcr: verified
+  how_to:
+    name: How-To
+    description: Document repeatable workflows.
+    aliases:
+    - how-to
+    - guide
+    - walkthrough
+    template: content/templates/how_to_template.md
+    tlcr: resources/tlcr/catalogue/how_to.md
+    verification:
+      template: verified
+      tlcr: indexed
+  exercise_q:
+    name: Exercise Question
+    description: Capture practice questions.
+    aliases:
+    - exercise question
+    template: content/templates/exercise_q.md
+    tlcr: null
+    verification:
+      template: unverified
+      tlcr: not_indexed
+  exercise_a:
+    name: Exercise Answer
+    description: Record exercise execution and outcomes.
+    aliases:
+    - exercise answer
+    template: content/templates/exercise_a.md
+    tlcr: null
+    verification:
+      template: unverified
+      tlcr: not_indexed
+  journal_logs:
+    name: Journal Logs
+    description: Record daily learning and activities.
+    aliases:
+    - daily log
+    - journal
+    template: content/templates/journal_logs.md
+    tlcr: null
+    verification:
+      template: unverified
+      tlcr: not_indexed
+  course_readme:
+    name: Course Readme
+    description: Organize a learning journey.
+    aliases:
+    - course overview
+    template: content/templates/course_readme.md
+    tlcr: null
+    verification:
+      template: unverified
+      tlcr: not_indexed
+  dashboard:
+    name: Dashboard
+    description: Navigate the knowledge vault.
+    aliases:
+    - vault index
+    template: content/templates/dashboard.md
+    tlcr: null
+    verification:
+      template: unverified
+      tlcr: not_indexed
+  video_to_atom:
+    name: Video To Atom Index
+    description: Extract atomic concepts from video.
+    aliases:
+    - video to atom
+    template: content/templates/video_to_atom.md
+    tlcr: resources/tlcr/catalogue/video_to_atom.md
+    verification:
+      template: unverified
+      tlcr: indexed
+  meeting_transcript:
+    name: Meeting Transcript
+    description: Structure meeting records.
+    aliases:
+    - meeting notes
+    template: content/templates/meeting_transcript.md
+    tlcr: resources/tlcr/catalogue/meeting_transcript.md
+    verification:
+      template: unverified
+      tlcr: indexed
+  standard_op_proc:
+    name: Standard Operating Procedure
+    description: Document operational procedures.
+    aliases:
+    - sop
+    template: content/templates/standard_op_proc_template.md
+    tlcr: resources/tlcr/catalogue/standard_op_proc.md
+    verification:
+      template: verified
+      tlcr: indexed
+  troubleshooting:
+    name: Troubleshooting
+    description: Document diagnosis and resolution.
+    aliases:
+    - troubleshooting guide
+    template: content/templates/troubleshooting_template.md
+    tlcr: resources/tlcr/catalogue/troubleshooting.md
+    verification:
+      template: unverified
+      tlcr: indexed
+  t2i_schema:
+    name: Text 2 Image
+    description: Structure image generation prompts.
+    aliases:
+    - text to image
+    - t2i
+    template: content/templates/t2i_schema_template.md
+    tlcr: resources/tlcr/catalogue/t2i_schema_template.md
+    verification:
+      template: unverified
+      tlcr: indexed
+  life_and_philosophy:
+    name: Life and Philosophy
+    description: Life and philosophy response contract.
+    aliases:
+    - life and philosophy
+    template: null
+    tlcr: resources/tlcr/catalogue/life_and_philosophy.md
+    verification:
+      template: not_indexed
+      tlcr: indexed
+

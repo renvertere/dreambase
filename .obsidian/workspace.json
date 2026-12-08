@@ -171,9 +171,12 @@
   },
   "active": "7d68787a71dc512a",
   "lastOpenFiles": [
+    "resources/registry.yaml~",
+    "resources/registry.yaml.md",
+    "resources/registry.yaml",
+    "resources/tlcr/catalogue/neutron.md",
     "content/templates/neutron_template.md",
     "content/prompts/neutron.prompt.md",
-    "resources/tlcr/catalogue/neutron.md",
     "content/prompts/atom.prompt.md",
     "resources/tlcr/catalogue/atoms.md",
     "content/knowledgebase/transcripts/video_tutorials/gitkeep_vidtuts.md",
@@ -196,8 +199,6 @@
     "content/templates/atoms_template.md",
     "content/templates/wip/iso-to-sow-high.md",
     "content/templates/wip/iso-to-sow.md",
-    "file:/home/rnjudas/Downloads/Brave/neutron_template.md",
-    "content/templates/web_report_template.md",
     "resources/resources/tlcr",
     "resources/resources",
     "resources/tlcr/catalogue",
@@ -208,7 +209,6 @@
     "resources/documents",
     "resources/template_overview/breakdowns",
     "resources/template_overview",
-    "resources/img/placeholder.file",
-    "Untitled"
+    "resources/img/placeholder.file"
   ]
 }
