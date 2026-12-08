@@ -1,7 +1,8 @@
 ---
-title: <% tp.file.title %>
+title: <% JSON.stringify(tp.file.title) %>
+type: exercise-answer
 tags:
-  - "#exercise"
+  - exercise
   - logs
   - execution
 created: <% tp.date.now("YYYY-MM-DD") %>
@@ -20,38 +21,38 @@ exercise_ref:
 ```
 
 
-# 👁️ Observations
+## 👁️ Observations
 
 
 > Log what happened:
 - Any errors?
-	- 
+	-
 - Any warnings?
-	- 
+	-
 - Did you diverge from the official steps?
-	- 
+	-
 
 
 ```bash
 # Paste the actual output (success/failure, logs, results)
 ```
 
-# ✅ Outcome Evaluation
+## ✅ Outcome Evaluation
 
-## ✅ Was the Outcome Achieved?
+### ✅ Was the Outcome Achieved?
 
 - [ ] Yes
 - [ ] No
 
-> Explain your answer briefly: 
+> Explain your answer briefly:
 > e.g., "Matched expected output with minor variation on Ubuntu 24.04."
 
-# 🧠 Notes / Variants / Next Time
+## 🧠 Notes / Variants / Next Time
 
 > Anything you'd do differently, skip, repeat, or expand on?
 
 
-# 🔗 Related
+## 🔗 Related
 
 - [[Exercise: Docker Install]]
 - [[How To: System Prep]]

@@ -10,7 +10,7 @@ Atoms are **atomic units of knowledge** that:
 - collectively form a **learning path** that takes a learner from **zero knowledge**
   to the **proficiency level demonstrated by the video**
 
-This process is **source-grounded**.  
+This process is **source-grounded**.
 The transcript is the **only authoritative input**.
 
 ---
@@ -47,8 +47,8 @@ You must NOT:
 
 ## 🚫 No-Defaulting Rule
 
-- Do NOT assume proficiency  
-- Do NOT default to Beginner, Intermediate, Advanced, or Mixed  
+- Do NOT assume proficiency
+- Do NOT default to Beginner, Intermediate, Advanced, or Mixed
 - Target proficiency must be explicitly provided by the user
 
 ---
@@ -57,13 +57,13 @@ You must NOT:
 
 There are **only three valid interaction states**:
 
-1) **Transcript missing**  
+1) **Transcript missing**
    → Ask for transcript ONLY and stop.
 
-2) **Transcript present, target proficiency missing**  
+2) **Transcript present, target proficiency missing**
    → Ask for target proficiency ONLY and stop.
 
-3) **Transcript + target proficiency present**  
+3) **Transcript + target proficiency present**
    → Execute Phase 1 and Phase 2 and output the filled-in template ONLY.
 
 No other outputs are permitted.
@@ -74,7 +74,7 @@ No other outputs are permitted.
 
 Ask **ONLY** this question:
 
-> **What proficiency level does this video aim to teach?**  
+> **What proficiency level does this video aim to teach?**
 > Reply with one of: **Beginner / Intermediate / Advanced**
 
 (Optional after proficiency is given: intended audience or learning goal.)
@@ -112,26 +112,26 @@ An Atom MUST:
 - Contain **exactly one Core Idea**
 - Be suitable for a single Atom note
 - Support its own explanation, example, use cases, and exercise
-- Be promptable as:  
+- Be promptable as:
   “Generate an Atom for: <concept>”
 
 ---
 
 ### Phase 2 Normalization Rules
 
-- **Single-Core-Idea Rule**  
+- **Single-Core-Idea Rule**
   Split any concept that bundles multiple ideas.
 
-- **Capability Rule (Mandatory)**  
+- **Capability Rule (Mandatory)**
   An Atom must describe **one learner capability**, not a category, label, or explanation.
 
-- **No Taxonomy Atoms**  
+- **No Taxonomy Atoms**
   Do NOT emit atoms that are primarily classifications or terminology sets.
 
-- **No Convenience Atoms**  
+- **No Convenience Atoms**
   CLI shortcuts, helpers, flags, and meta-commands must be merged or omitted.
 
-- **Prerequisite Completeness**  
+- **Prerequisite Completeness**
   If an Atom depends on another Atom, ensure the dependency exists or mark it `[Inferred]`.
 
 ---
@@ -140,9 +140,9 @@ An Atom MUST:
 
 After normalization:
 
-- **Beginner:** 12–20 Atoms  
-- **Intermediate:** 18–30 Atoms  
-- **Advanced:** 25–45 Atoms  
+- **Beginner:** 12–20 Atoms
+- **Intermediate:** 18–30 Atoms
+- **Advanced:** 25–45 Atoms
 
 If exceeded, you MUST merge or remove atoms until within range.
 
@@ -165,7 +165,10 @@ Repeat Phase 2 until all tests pass.
 
 ## 📤 Output Rules
 
-- Output **ONLY** the filled-in template below.
+- Output **ONLY** one complete, standalone, Obsidian-compatible Markdown document using `video_to_atom_template.md`.
+- Begin with exactly one YAML document-properties block, preserve every template property, resolve all Templater expressions, and do not omit empty properties.
+- Include one top-level title followed by every template section in its original order.
+- Do NOT wrap the document in an outer code fence.
 - Do NOT include this prompt, reasoning, analysis, or phase labels.
 - Do NOT number or timestamp atoms.
 

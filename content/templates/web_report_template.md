@@ -1,27 +1,26 @@
 ---
 id: <% tp.date.now("YYYYMMDDHHmm") %>
-title: <% tp.file.title %>
-type: atom
+title: <% JSON.stringify(tp.file.title) %>
+type: web-report
 tags:
   - note
   - concept
   - web-report
 source:
-aliases:
-  - N/A
+aliases: []
 related:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 # 🧾 <% tp.file.title %>
 > Investigation entry generated via web_report protocol.
 
-# 🧭 Overview
-> Scope, key question, date range, and summary of intent. 
+## 🧭 Overview
+> Scope, key question, date range, and summary of intent.
 > Clearly define what the investigation covers and what outcome or verdict is expected.
 
 ---
 
-# 📑 Findings
+## 📑 Findings
 
 > Each fact includes **Confidence (0–100%)** — how confident _we are_ that it’s correct — and **Risk Level** — how likely it could mislead.
 
@@ -30,7 +29,7 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ---
 
-# 🧩 Evidence Table
+## 🧩 Evidence Table
 
 > **Legend:**
 > 	- **Risk Level:** chance this claim or source is unreliable (Low / Medium / High)
@@ -46,36 +45,36 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ---
 
-# 🧠 Source Annotations
+## 🧠 Source Annotations
 
 > **Legend:**
 > 	- **Authorship Score (0.0–1.0):** likelihood of being human-written (1.0 = confirmed human)
 > 	- **Risk Rating:** how likely the source is biased or unreliable
 > 	- **Credibility:** qualitative measure based on transparency and reputation
 
-### [S1] 
-- Type: Primary | Secondary | Forum  
-- Risk Rating: Low | Medium | High (+ rationale)  
-- Summary: …  
-- Credibility: …  
-- Comment: …  
+### [S1]
+- Type: Primary | Secondary | Forum
+- Risk Rating: Low | Medium | High (+ rationale)
+- Summary: …
+- Credibility: …
+- Comment: …
 - Authorship Score (Human vs Bot): 0.0–1.0 (+ rationale)
 
 *(Repeat for each source ID.)*
 
 ---
 
-# ⚖️ Consistency Check
+## ⚖️ Consistency Check
 > Summarize convergences, contradictions, and how conflicts were resolved.
 
 ---
 
-# 🕳️ Gaps & Unknowns
+## 🕳️ Gaps & Unknowns
 > Identify missing evidence, unverified claims, or areas requiring follow-up research.
 
 ---
 
-# 📊 Integrity Summary
+## 📊 Integrity Summary
 
 > Legend:
 > 	- Risk = how trustworthy each group of sources is
@@ -95,18 +94,18 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ---
 
-# 🗂️ Appendix A – Artifacts
+## 🗂️ Appendix A – Artifacts
 > Screenshots or snapshots of referenced pages.
 > Include caption, timestamp, SHA-256 hash, and source ID.
 
 ---
 
-# 🔍 Appendix B – Search Log
+## 🔍 Appendix B – Search Log
 > Document search engines, queries, visited or discarded links, and why each was included or excluded.
 
 ---
 
-# 🧮 Global Confidence
+## 🧮 Global Confidence
 > Legend:
 > 	Global Confidence = combined score showing how solid the whole report is, after giving more influence to more important claims.
 > 	(Plain formula: higher-importance facts count more toward the overall confidence.)
@@ -116,6 +115,6 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ---
 
-# 🚨 Alerts
+## 🚨 Alerts
 >List claims triggering alerts (Average Risk ≥ Medium or Confidence < 70).
 >Provide brief notes or next steps for corrective validation.

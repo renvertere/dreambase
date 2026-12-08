@@ -1,14 +1,13 @@
 ---
 id: <% tp.date.now("YYYYMMDDHHmm") %>
-title: <% tp.file.title %>
+title: <% JSON.stringify(tp.file.title) %>
 type: atom
 tags:
   - atom
   - note
   - concept
 source:
-aliases:
-  - N/A
+aliases: []
 related:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
@@ -18,7 +17,7 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 > Capture the concept in **precise, technical terms** (definition, standard, or core statement).
 
 ## 🧠 Explanation
-> Rewrite the idea in **layman-friendly language** — clear, simple, and relatable, but not childish.  
+> Rewrite the idea in **layman-friendly language** — clear, simple, and relatable, but not childish.
 > Use analogies or real-world examples where useful.
 
 ## 🔗 Related
@@ -38,5 +37,3 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ## 🎯 Exercise
 > Write a simple exercise question that tests this concept.
-
-

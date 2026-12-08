@@ -1,7 +1,8 @@
 ---
-title: <% tp.file.title %>
+title: <% JSON.stringify(tp.file.title) %>
+type: exercise-question
 tags:
-  - "#exercise"
+  - exercise
   - logs
   - execution
 created: <% tp.date.now("YYYY-MM-DD") %>
@@ -16,7 +17,7 @@ exercise_ref:
 
 [[Answer]]
 
-# 🔗 Related
+## 🔗 Related
 
 - [[Exercise: Docker Install]]
 - [[How To: System Prep]]

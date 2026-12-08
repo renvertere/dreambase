@@ -1,21 +1,47 @@
 Here is my Prompt:
 
+# Text-to-Image Schema Prompt
 
+Convert the supplied image concept into `t2i_schema_template.md`.
+
+## Output Requirements
+
+1. Generate one complete, standalone, Obsidian-compatible Markdown document beginning with exactly one YAML document-properties block.
+2. Preserve every property from the template, resolve all Templater expressions, and do not omit empty properties.
+3. Include one top-level title followed by every template section in its original order.
+4. Populate the Rendered Table and Structured Prompt from the supplied concept.
+5. Do not wrap the document in an outer code fence or add commentary outside it.
+
+## Guardrails
+
+- Preserve the template's node order.
+- Do not include this prompt in the response.
 
 ---
 
 Here is my template:
 
+---
+title: <% JSON.stringify(tp.file.title) %>
+type: t2i_prompt
+tags:
+  - comfyui
+  - t2i
+  - template
+  - structured
+created: <% tp.date.now("YYYY-MM-DD") %>
+version: "1.0"
+---
 # 🎨 T2I Schema Template — <% tp.file.title %>
 
-> This document standardizes your text-to-image prompt 
+> This document standardizes your text-to-image prompt
 > into structured nodes for most vision models.
 
 ---
 
 ## 🧠 **1. Rendered Table**
 
-> The **Rendered Table** is a visual, human-readable breakdown of your prompt.  
+> The **Rendered Table** is a visual, human-readable breakdown of your prompt.
 
 | **Node Category**                                 | **Keywords / Elements**        | **Tags**                                                  |
 | ------------------------------------------------- | ------------------------------ | --------------------------------------------------------- |
@@ -47,7 +73,6 @@ Hyper-realistic, 16k resolution, intricate details, (masterpiece, award winning 
 
 <lora:ral-drp:0.35> ral-drp <lora:WildcardX-XL-Detail-Enhancer:0.95> <lora:xl_more_art-full_v1:0.285> <lora:zavy-bcklt-sdxl:0.25> zavy-bcklt <lora:RMSDXL_Creative:0.24> <lora:add-detail-xl:1> <lora:MJ52:0.285>
 ```
-
 
 ---
 

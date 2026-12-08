@@ -1,5 +1,5 @@
 ---
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 type: video-transcript
 tags:
   - video

@@ -1,19 +1,16 @@
 ---
-
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 type: executive-delivery-assessment
 tags:
-
-* executive
-* delivery
-* assessment
-* solution
-* planning
-  created: <% tp.date.now("YYYY-MM-DD") %>
-  status:
-  owner:
-  stakeholders:
-
+  - executive
+  - delivery
+  - assessment
+  - solution
+  - planning
+created: <% tp.date.now("YYYY-MM-DD") %>
+status:
+owner:
+stakeholders:
 ---
 
 # Executive Delivery Assessment — <% tp.file.title %>
@@ -22,13 +19,13 @@ tags:
 
 ---
 
-# 1. Executive Summary
+## 1. Executive Summary
 
-## Objective
+### Objective
 
 > State what needs to be achieved in clear business language.
 
-## Recommendation
+### Recommendation
 
 * Recommendation: Approve / Reject / Approve with Conditions
 * Delivery Confidence: High / Medium / Low
@@ -37,7 +34,7 @@ tags:
 * Business Owner:
 * Technical / Delivery Owner:
 
-## Summary Statement
+### Summary Statement
 
 > Summarize the assessment in one short paragraph.
 
@@ -47,7 +44,7 @@ Example:
 
 ---
 
-# 2. Delivery Timeline
+## 2. Delivery Timeline
 
 | Phase                                      | Purpose                                                                           | Estimated Duration | Key Deliverables | Exit Criteria |
 | ------------------------------------------ | --------------------------------------------------------------------------------- | ------------------ | ---------------- | ------------- |
@@ -57,7 +54,7 @@ Example:
 | Phase 4 — Validation                       | Confirm that the outcome has been achieved and is fit for use                     |                    |                  |               |
 | Phase 5 — Handover / Operationalisation    | Move into normal support, ownership, and reporting                                |                    |                  |               |
 
-## Timeline Summary
+### Timeline Summary
 
 | Item                         | Estimate            |
 | ---------------------------- | ------------------- |
@@ -69,9 +66,9 @@ Example:
 
 ---
 
-# 3. Effort Assessment
+## 3. Effort Assessment
 
-## Effort Summary
+### Effort Summary
 
 | Role / Team                  | Estimated Effort | Responsibility |
 | ---------------------------- | ---------------: | -------------- |
@@ -83,13 +80,13 @@ Example:
 | Security / Compliance        |                  |                |
 | Vendor / Third Party         |                  |                |
 
-## Effort Notes
+### Effort Notes
 
 *
 *
 *
 
-## Capacity Impact
+### Capacity Impact
 
 > Explain whether the work can be absorbed by current teams or requires dedicated allocation.
 
@@ -101,9 +98,9 @@ Example:
 
 ---
 
-# 4. Bill of Materials
+## 4. Bill of Materials
 
-## Materials Summary
+### Materials Summary
 
 | Item | Category                  | Required For | Estimated Cost | Status                         | Notes |
 | ---- | ------------------------- | ------------ | -------------: | ------------------------------ | ----- |
@@ -114,7 +111,7 @@ Example:
 |      | Professional Services     |              |                | Required / Optional / Existing |       |
 |      | Training / Enablement     |              |                | Required / Optional / Existing |       |
 
-## BOM Summary
+### BOM Summary
 
 | Cost Area                | Estimated Cost | Confidence          |
 | ------------------------ | -------------: | ------------------- |
@@ -124,7 +121,7 @@ Example:
 | External / Vendor Cost   |                | High / Medium / Low |
 | Total Estimated Cost     |                | High / Medium / Low |
 
-## Key Cost Drivers
+### Key Cost Drivers
 
 *
 *
@@ -132,9 +129,9 @@ Example:
 
 ---
 
-# 5. Dependencies
+## 5. Dependencies
 
-## Dependency Summary
+### Dependency Summary
 
 | Dependency | Type                  | Owner | Required By | Impact if Delayed |
 | ---------- | --------------------- | ----- | ----------- | ----------------- |
@@ -145,7 +142,7 @@ Example:
 |            | Procurement           |       |             |                   |
 |            | Security / Compliance |       |             |                   |
 
-## Critical Dependencies
+### Critical Dependencies
 
 > List dependencies that directly affect delivery timeline or feasibility.
 
@@ -155,7 +152,7 @@ Example:
 
 ---
 
-# 6. Decision Required
+## 6. Decision Required
 
 | Decision Area              | Detail |
 | -------------------------- | ------ |
@@ -167,26 +164,26 @@ Example:
 
 ---
 
-# 7. Outcome to Be Achieved
+## 7. Outcome to Be Achieved
 
-## Target Outcome
+### Target Outcome
 
 > Describe the end state that must be achieved.
 
-## Success Definition
+### Success Definition
 
 | Success Measure | Target / Expected Result |
 | --------------- | ------------------------ |
 |                 |                          |
 |                 |                          |
 
-## In Scope
+### In Scope
 
 *
 *
 *
 
-## Out of Scope
+### Out of Scope
 
 *
 *
@@ -194,7 +191,7 @@ Example:
 
 ---
 
-# 8. Risk and Constraint Summary
+## 8. Risk and Constraint Summary
 
 | Risk / Constraint | Impact              | Likelihood          | Mitigation | Owner |
 | ----------------- | ------------------- | ------------------- | ---------- | ----- |
@@ -202,7 +199,7 @@ Example:
 |                   | High / Medium / Low | High / Medium / Low |            |       |
 |                   | High / Medium / Low | High / Medium / Low |            |       |
 
-## Key Delivery Constraints
+### Key Delivery Constraints
 
 *
 *
@@ -210,7 +207,7 @@ Example:
 
 ---
 
-# 9. Delivery Readiness
+## 9. Delivery Readiness
 
 | Readiness Area                 | Status                | Notes |
 | ------------------------------ | --------------------- | ----- |
@@ -223,15 +220,15 @@ Example:
 | Operational Owner Assigned     | Ready / Gap / Unknown |       |
 | Support Model Defined          | Ready / Gap / Unknown |       |
 
-## Overall Readiness
+### Overall Readiness
 
 * Ready to Proceed / Proceed with Conditions / Not Ready
 
 ---
 
-# 10. Implementation Approach
+## 10. Implementation Approach
 
-## Delivery Approach
+### Delivery Approach
 
 > Explain how the work will be delivered at a high level.
 
@@ -239,7 +236,7 @@ Example:
 
 > Delivery will follow a phased approach to reduce risk. The first phase confirms scope, dependencies, and material readiness. Implementation will then proceed through controlled execution, validation, and operational handover.
 
-## Delivery Model
+### Delivery Model
 
 | Area                | Approach                                          |
 | ------------------- | ------------------------------------------------- |
@@ -250,23 +247,23 @@ Example:
 
 ---
 
-# 11. Final Recommendation
+## 11. Final Recommendation
 
-## Recommendation
+### Recommendation
 
 > Approve / Reject / Approve with Conditions
 
-## Reason
+### Reason
 
 > State the core reason for the recommendation.
 
-## Conditions for Approval
+### Conditions for Approval
 
 *
 *
 *
 
-## Immediate Next Actions
+### Immediate Next Actions
 
 | Action | Owner | Due Date |
 | ------ | ----- | -------- |
@@ -275,7 +272,7 @@ Example:
 
 ---
 
-# 12. Prompt for Use
+## 12. Prompt for Use
 
 > I am going to provide you with a proposed initiative, technical change, operational improvement, or solution objective.
 > Convert it into an Executive Delivery Assessment.
@@ -284,7 +281,7 @@ Example:
 >
 > Keep the output executive-facing. Avoid unnecessary technical depth unless it directly affects cost, timeline, effort, risk, or dependencies.
 
-## Guidelines
+### Guidelines
 
 * State the objective in clear business language.
 * Identify the decision required from leadership.
@@ -297,6 +294,6 @@ Example:
 * Assess delivery readiness.
 * Provide a final recommendation with conditions and immediate next actions.
 
-## Output
+### Output
 
 Return a fully structured markdown document using this Executive Delivery Assessment template.

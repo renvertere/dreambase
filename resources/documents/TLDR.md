@@ -1,57 +1,48 @@
-### 🧭 Step 1 — Create a New Project Folder
-Make a folder for your topic (e.g., `Coding Studies`, `Plumbing`, `Rocket Science`, `Calculas`, etc).
+---
+title: DreamBase Quick Start
+type: guide
+tags:
+  - dreambase
+  - quick-start
+  - obsidian
+updated: 2026-12-08
+---
 
-### 🧩 Step 2 — Add Project Instructions
-Add the following instructions to your project folder: (ChatGPT example)
-*Update the project specifics to fit your project topic*
+# DreamBase Quick Start
 
-```yaml
-project_topic:
-  name: "<Your Project Name>"
-  description: "<Short description of what this folder covers>"
-  scope:
-    include:
-      - notes and guides directly related to the topic
-    exclude:
-      - unrelated technologies or off-topic commentary
+## Requirements
 
-## 📐 Rules
-1. Use ONLY the provided templates (`*_template.md`) and prompts (`*.prompt.md`).
-2. Follow the section order and structure exactly.
-3. Stay within the declared topic scope.
-4. Output new content in the correct category (atoms, exercises, how-to, logs, transcripts).
-5. Update `dashboard_template.md` when adding new content.
+- Obsidian
+- Templater community plugin
+- Dataview community plugin
+- An LLM capable of following Markdown instructions, if using prompt-backed generation
 
-## 🎛️ Response Convention
-- **Explain** → `atom_template.md`
-- **Guide / How-To** → `how_to_template.md`
-- **Practice** → `exercise_q_template.md`
-- **Reflect** → `journal_logs_template.md`
-- **Overview** → `dashboard_template.md` or `course_readme_template.md`
-- **Transcript** → `meeting_transcript_template.md` or `video_to_atom_template.md`
-```
+DreamBase does not require application code or repository scripts. The optional `makeobsvault` shell helper remains available in `resources/documents/VAULT_SETUP.md` for users who already rely on it.
 
-![project instructions](../img/project_instructions.gif)
+## Choose a Resource
 
-## 💬 Paid vs Free LLM's
-DreamBase works with **any** language model — paid or free — as long as it can process Markdown input and follow structured prompts.  
-Here’s how the setup differs:
+- Use **Neutron** for an intuitive, non-technical explanation.
+- Use **Atom** for one precise technical concept.
+- Use **How-To** for a repeatable procedure.
+- Use **Troubleshooting** for diagnosis and resolution.
+- Use **Course Readme** for a learning path.
+- Use **Meeting Transcript** or **Video to Atom** for source extraction.
+- Use **Standard Operating Procedure** for controlled operations.
+- Use **Text to Image**, **Life and Philosophy**, or **Web Report** for their specialized formats.
+- Use the Dashboard, Exercise, Journal, and Assessment templates directly in Obsidian.
 
-### 💎 Paid LLMs (e.g., ChatGPT Plus, Claude Pro)
+## Prompt-Backed Workflow
 
-- ✅ You can **upload** all your template (`*_template.md`) and prompt (`*.prompt.md`) files directly into a **Project Folder**.
+1. Open `resources/tlcr/TLCR.md`.
+2. Select and copy the complete TLCR entry for your resource.
+3. Paste it into your LLM and wait for acknowledgement.
+4. Provide your subject or source material.
+5. Save the returned complete Markdown document in the appropriate vault location.
 
+## Required Output
 
-### 🪶 Free LLMs (e.g., ChatGPT Free, Ollama + OpenWebUI, Gemini, Mistral)
+The response must begin with exactly one YAML document-properties block and include the entire selected template. Every property must remain present, even when empty. Templater expressions must be resolved, and no commentary may appear outside the Markdown document.
 
-- ⚙️ You’ll need to **manually construct your prompts to fit the desired output** at the start of each chat.
-    > Example:  Prompt
-    > Here is my PROMPT:
-    > *paste the contents of the associated \*_promtp.md*
-    > Here is my TEMPLATE:
-    > *paste the contents of the associated \*_template.md*
-    > Acknowledge this instruction.
-- 🚀 This will ensure the model creates a chatbased memory locked to the desired template. 
-- ✅ You will need to do this for every template type you want to use.
+## Project Scope
 
-![free_vs_paid](../img/free_vs_paid.gif)
+For topic-isolated vaults, provide the LLM with `content/prompts/llm_project_instructions.md` and complete its project-initialization sequence before generating notes.

@@ -5,7 +5,7 @@ Please parse it into the above Troubleshooting template.
 
 # Guidelines
 
-1) **Do NOT include the document properties (the YAML block between `---` and `---`).** Obsidian generates this automatically.
+1) Generate one complete, standalone, Obsidian-compatible Markdown document beginning with exactly one YAML document-properties block. Preserve every property from `troubleshooting_template.md`, resolve all Templater expressions, and do not omit empty properties. Include one top-level title and every template section.
 2) Capture the **problem statement** that user provided in the prompt
 3) Capture the **goal** the user wanted to achieve.
 4) Write the **problem twice**: once in technical terms, once in layman’s language.
@@ -14,6 +14,7 @@ Please parse it into the above Troubleshooting template.
 7) Provide a **step-by-step practical solution**.
 8) Add a verification section showing how to confirm resolution.
 9) Link to related notes if applicable.
+10) Do not wrap the document in an outer code fence or add commentary outside it.
 
 ## **Output**
 - Now, using the above rules, produce the troubleshooting guide.
@@ -25,47 +26,55 @@ Please parse it into the above Troubleshooting template.
 
 Here is my template:
 
+---
+title: <% JSON.stringify(tp.file.title) %>
+type: troubleshooting
+tags:
+  - troubleshooting
+  - guide
+created: <% tp.date.now("YYYY-MM-DD") %>
+---
 # 🛠️ <% tp.file.title %>
 
 ## 🎯 Goal
-> What was the user trying to do?  
+> What was the user trying to do?
 > e.g., "Start a virtual machine", "Connect to a database", "Run a command".
 
 ---
 
 ## ⚠️ Problem (Technical)
-> Describe the issue in **precise, technical terms** using the error message or observed failure.  
+> Describe the issue in **precise, technical terms** using the error message or observed failure.
 > e.g., "Permission denied when accessing `/home/user/.local/share/locale`."
 
 ---
 
 ## 🤔 Problem (Layman)
-> Translate the technical issue into **simple language**.  
+> Translate the technical issue into **simple language**.
 > e.g., "The program tried to open a folder but didn’t have the right key, so it was stopped."
 
 ---
 
 ## 🌍 Real-World Analogy
-Think of the system like a **highway**:  
-- The **CPU** is the number of lanes.  
-- The **processes** are cars driving.  
-- A bottleneck (like permissions, missing files, or misconfiguration) is a **toll booth blocking cars**.  
+Think of the system like a **highway**:
+- The **CPU** is the number of lanes.
+- The **processes** are cars driving.
+- A bottleneck (like permissions, missing files, or misconfiguration) is a **toll booth blocking cars**.
 When the booth is blocked, no matter how many lanes exist, traffic backs up and nothing moves forward.
 
 ---
 
 ## 🔍 Areas to Investigate
-- Misconfiguration in setup or environment  
-- Permissions or ownership problems  
-- Missing dependencies or paths  
-- Resource or network limitations  
+- Misconfiguration in setup or environment
+- Permissions or ownership problems
+- Missing dependencies or paths
+- Resource or network limitations
 
 ---
 
 ## 🛠️ Practical Solution
 Step-by-step troubleshooting actions:
 
-1. **Step 1** — Confirm the error context.  
+1. **Step 1** — Confirm the error context.
    ```bash
    # Example: reproduce the issue or check logs
    ```
@@ -84,7 +93,7 @@ Step-by-step troubleshooting actions:
 
 ## ✅ Verification
 
-> Define how to confirm the issue is resolved.  
+> Define how to confirm the issue is resolved.
 > e.g., "Command executes successfully and produces the expected output."
 
 ## 🔗 Related Notes

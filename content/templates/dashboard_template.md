@@ -1,16 +1,17 @@
 ---
-title: 🧭 Index
+title: "🧭 Index"
+type: dashboard
 tags:
   - dashboard
   - index
 created: <% tp.date.now("YYYY-MM-DD") %>
-updted:
+updated:
 ---
 # 🧭 Vault Index
 Welcome to the main entry point. Use this dashboard to navigate the Notes, How-To guides, README references, and daily logs.
 
 ---
-# 📄 Reference Notes
+## 📄 Reference Notes
 ```dataview
 TABLE file.name as "Topic", file.mtime as "Last Updated"
 FROM "content/knowledgebase"
@@ -19,7 +20,7 @@ SORT file.mtime desc
 ```
 
 
-## 📚 Atom Notes
+### 📚 Atom Notes
 ```dataview
 TABLE file.name as "Note", file.mtime as "Last Modified"
 FROM "content/knowledgebase/atoms"
@@ -28,7 +29,7 @@ SORT file.mtime desc
 ```
 
 
-# 🛠️ How-To Guides
+## 🛠️ How-To Guides
 ```dataview
 TABLE file.name as "Note", file.mtime as "Last Modified"
 FROM "content/knowledgebase/how_to"
@@ -37,11 +38,10 @@ SORT file.mtime desc
 ```
 
 
-# 📅 Daily Logs
+## 📅 Daily Logs
 ```dataview
 TABLE file.name as "Log", created
 FROM "content/knowledgebase/journal_logs"
 WHERE contains(type, "daily")
 SORT file.mtime desc
 ```
-

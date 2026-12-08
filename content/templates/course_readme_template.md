@@ -1,7 +1,7 @@
 ---
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 topic:
-type: readme
+type: course-readme
 tags:
   - readme
   - overview
@@ -10,7 +10,7 @@ course_link:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-# <% tp.file.topic %>
+# <% tp.file.title %>
 
 > Provide a brief overview of the course or system here.
 

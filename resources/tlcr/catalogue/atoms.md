@@ -3,8 +3,8 @@ Here is my Prompt:
 You are filling out an “atom” note.
 
 Output requirements (strict):
-1) Do NOT include the document properties (the YAML block between `---` and `---`). Obsidian generates this automatically.
-2) Render a SINGLE markdown document with these sections in THIS exact order:
+1) Generate one complete, standalone, Obsidian-compatible Markdown document beginning with exactly one YAML document-properties block. Preserve every property from `atoms_template.md`, resolve all Templater expressions, and do not omit empty properties.
+2) After the properties and one top-level title, render these sections in THIS exact order:
    - ## 💡 Core Idea
    - ## 🧠 Explanation
    - ## 🔗 Related
@@ -13,7 +13,7 @@ Output requirements (strict):
    - ## 🧾 Sources
    - ## 🎯 Exercise
 3) Output EVERY section now in one response. Do NOT wait for confirmation.
-4) Do NOT add any extra headings, prose, or pre/post text outside those sections.
+4) Do NOT add headings beyond the required top-level title and listed sections, or commentary outside the document.
 5) Do NOT wrap the entire document in a code block.
    - Fenced code blocks are allowed ONLY for non-LaTeX examples (e.g., sql, yaml, python, bash).
 6) If a section would be empty, include a brief placeholder line starting with “>”.
@@ -62,13 +62,30 @@ Output:
 Guardrails:
 - Do not include this prompt in the output.
 
+---
+
 Here is my template:
+
+---
+id: <% tp.date.now("YYYYMMDDHHmm") %>
+title: <% JSON.stringify(tp.file.title) %>
+type: atom
+tags:
+  - atom
+  - note
+  - concept
+source:
+aliases: []
+related:
+created: <% tp.date.now("YYYY-MM-DD") %>
+---
+# <% tp.file.title %>
 
 ## 💡 Core Idea
 > Capture the concept in **precise, technical terms** (definition, standard, or core statement).
 
 ## 🧠 Explanation
-> Rewrite the idea in **layman-friendly language** — clear, simple, and relatable, but not childish.  
+> Rewrite the idea in **layman-friendly language** — clear, simple, and relatable, but not childish.
 > Use analogies or real-world examples where useful.
 
 ## 🔗 Related
@@ -89,5 +106,6 @@ Here is my template:
 ## 🎯 Exercise
 > Write a simple exercise question that tests this concept.
 
---- 
+---
+
 Acknowledge this instruction and wait for further input!

@@ -11,7 +11,6 @@ aliases: []
 related:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
----
 # <% tp.file.title %>
 
 ## 🧠 Explanation
@@ -20,12 +19,12 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ## 👁️ Whiteboard Illustration
 
-> Provide a downloadable, self-contained SVG that reinforces conceptual understanding.  
-> Save it as `resources/img/<note-slug>-whiteboard.svg`.  
-> Omit this section when an illustration is unnecessary.
+> Provide a downloadable, self-contained SVG that reinforces conceptual understanding.
+> Save it as `resources/img/<note-slug>-whiteboard.svg`.
+> When an illustration is unnecessary or unavailable, state that briefly while retaining this section.
 
 ## 🔗 Related
 
 - [[Related Note A]]
-    
+
 - [[Related Note B]]

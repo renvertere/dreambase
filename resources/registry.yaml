@@ -12,10 +12,11 @@ templates:
     - atoms
     - atomic note
     template: content/templates/atoms_template.md
+    prompt: content/prompts/atom.prompt.md
     tlcr: resources/tlcr/catalogue/atoms.md
     verification:
       template: verified
-      tlcr: indexed
+      tlcr: verified
   neutron:
     name: Neutron
     description: Build intuitive conceptual understanding.
@@ -23,6 +24,7 @@ templates:
     - neutrons
     - pre-atom
     template: content/templates/neutron_template.md
+    prompt: content/prompts/neutron.prompt.md
     tlcr: resources/tlcr/catalogue/neutron.md
     verification:
       template: verified
@@ -35,29 +37,32 @@ templates:
     - guide
     - walkthrough
     template: content/templates/how_to_template.md
+    prompt: content/prompts/how_to.prompt.md
     tlcr: resources/tlcr/catalogue/how_to.md
     verification:
       template: verified
-      tlcr: indexed
+      tlcr: verified
   exercise_q:
     name: Exercise Question
     description: Capture practice questions.
     aliases:
     - exercise question
-    template: content/templates/exercise_q.md
+    template: content/templates/exercise_q_template.md
+    prompt: null
     tlcr: null
     verification:
-      template: unverified
+      template: verified
       tlcr: not_indexed
   exercise_a:
     name: Exercise Answer
     description: Record exercise execution and outcomes.
     aliases:
     - exercise answer
-    template: content/templates/exercise_a.md
+    template: content/templates/exercise_a_template.md
+    prompt: null
     tlcr: null
     verification:
-      template: unverified
+      template: verified
       tlcr: not_indexed
   journal_logs:
     name: Journal Logs
@@ -65,71 +70,78 @@ templates:
     aliases:
     - daily log
     - journal
-    template: content/templates/journal_logs.md
+    template: content/templates/journal_logs_template.md
+    prompt: null
     tlcr: null
     verification:
-      template: unverified
+      template: verified
       tlcr: not_indexed
   course_readme:
     name: Course Readme
     description: Organize a learning journey.
     aliases:
     - course overview
-    template: content/templates/course_readme.md
-    tlcr: null
+    template: content/templates/course_readme_template.md
+    prompt: content/prompts/course_readme.prompt.md
+    tlcr: resources/tlcr/catalogue/course_readme.md
     verification:
-      template: unverified
-      tlcr: not_indexed
+      template: verified
+      tlcr: verified
   dashboard:
     name: Dashboard
     description: Navigate the knowledge vault.
     aliases:
     - vault index
-    template: content/templates/dashboard.md
+    template: content/templates/dashboard_template.md
+    prompt: null
     tlcr: null
     verification:
-      template: unverified
+      template: verified
       tlcr: not_indexed
   video_to_atom:
     name: Video To Atom Index
     description: Extract atomic concepts from video.
     aliases:
     - video to atom
-    template: content/templates/video_to_atom.md
+    template: content/templates/video_to_atom_template.md
+    prompt: content/prompts/video_to_atom.prompt.md
     tlcr: resources/tlcr/catalogue/video_to_atom.md
     verification:
-      template: unverified
-      tlcr: indexed
+      template: verified
+      tlcr: verified
   meeting_transcript:
     name: Meeting Transcript
     description: Structure meeting records.
     aliases:
     - meeting notes
-    template: content/templates/meeting_transcript.md
+    template: content/templates/meeting_transcript_template.md
+    prompt: content/prompts/meeting_transcript.prompt.md
     tlcr: resources/tlcr/catalogue/meeting_transcript.md
     verification:
-      template: unverified
-      tlcr: indexed
+      template: verified
+      tlcr: verified
   standard_op_proc:
     name: Standard Operating Procedure
     description: Document operational procedures.
     aliases:
     - sop
     template: content/templates/standard_op_proc_template.md
+    prompt: content/prompts/standard_op_proc_prompt.md
     tlcr: resources/tlcr/catalogue/standard_op_proc.md
     verification:
       template: verified
-      tlcr: indexed
+      tlcr: verified
   troubleshooting:
     name: Troubleshooting
     description: Document diagnosis and resolution.
     aliases:
     - troubleshooting guide
     template: content/templates/troubleshooting_template.md
+    prompt: content/prompts/troubleshooting_prompt.md
     tlcr: resources/tlcr/catalogue/troubleshooting.md
     verification:
-      template: unverified
-      tlcr: indexed
+      template: verified
+      tlcr: verified
   t2i_schema:
     name: Text 2 Image
     description: Structure image generation prompts.
@@ -137,18 +149,53 @@ templates:
     - text to image
     - t2i
     template: content/templates/t2i_schema_template.md
+    prompt: content/prompts/t2i_schema.prompt.md
     tlcr: resources/tlcr/catalogue/t2i_schema_template.md
     verification:
-      template: unverified
-      tlcr: indexed
+      template: verified
+      tlcr: verified
   life_and_philosophy:
     name: Life and Philosophy
     description: Life and philosophy response contract.
     aliases:
     - life and philosophy
-    template: null
+    template: content/templates/life_and_philosophy_template.md
+    prompt: content/prompts/life_and_philosophy_prompt.md
     tlcr: resources/tlcr/catalogue/life_and_philosophy.md
     verification:
-      template: not_indexed
-      tlcr: indexed
-
+      template: verified
+      tlcr: verified
+  web_report:
+    name: Web Report
+    description: Produce evidence-grounded research reports.
+    aliases:
+    - web investigation
+    - research report
+    template: content/templates/web_report_template.md
+    prompt: content/prompts/web_report.prompt.md
+    tlcr: resources/tlcr/catalogue/web_report.md
+    verification:
+      template: verified
+      tlcr: verified
+  solution_assessment:
+    name: Solution Assessment
+    description: Evaluate a proposed technical or business solution.
+    aliases:
+    - technical assessment
+    template: content/templates/technical_assessments.md
+    prompt: null
+    tlcr: null
+    verification:
+      template: verified
+      tlcr: not_indexed
+  executive_delivery_assessment:
+    name: Executive Delivery Assessment
+    description: Assess delivery effort, materials, dependencies, and decisions.
+    aliases:
+    - delivery assessment
+    template: content/templates/executive_delivery_assessment.md
+    prompt: null
+    tlcr: null
+    verification:
+      template: verified
+      tlcr: not_indexed

@@ -1,22 +1,40 @@
-# ⚡ TL;CR — Fast track to using DreamBase
-
-- Just **jump right in** and try a template, pick one from the catalogue below!
-	- Copy its contents,
-	- post it to an LLM,
-	- then prompt it to: `Explain Nuclear Physics`
-
+---
+title: DreamBase TLCR Catalogue
+type: index
+tags:
+  - tlcr
+  - prompts
+  - templates
+updated: 2026-12-08
 ---
 
+# DreamBase TLCR Catalogue
 
-# ⚡ DreamBase TLCR Index
+Each TLCR entry combines the canonical prompt and its matching template into one copy-ready Markdown document.
 
-| Template                               | Logic                                                                 |
-| -------------------------------------- | --------------------------------------------------------------------- |
-| **Atoms**                              | [[resources/tlcr/catalogue/atoms\|atoms]]                             |
-| **How-To**                             | [[resources/tlcr/catalogue/how_to\|how_to]]                           |
-| **Video To Atom Index**                | [[resources/tlcr/catalogue/video_to_atom\|video_to_atom]]             |
-| **Meeting Transcript**                 | [[resources/tlcr/catalogue/meeting_transcript\|meeting_transcript]]   |
-| **SOP (Standard Operating Procedure)** | [[resources/tlcr/catalogue/standard_op_proc\|standard_op_proc]]       |
-| **Troubleshooting**                    | [[resources/tlcr/catalogue/troubleshooting\|troubleshooting]]         |
-| **Text 2 Image**                       | [[resources/tlcr/catalogue/t2i_schema_template\|t2i_schema_template]] |
-| **Life And Philosopy**                 | [[life_and_philosophy]]                                               |
+## Quick Start
+
+1. Choose an entry from the catalogue.
+2. Copy its complete contents into an LLM conversation.
+3. Wait for acknowledgement, then provide the requested subject or source material.
+4. Save the returned complete Markdown document in your vault.
+
+## Catalogue
+
+| Resource | Entry |
+| --- | --- |
+| Atom | [[resources/tlcr/catalogue/atoms\|atoms]] |
+| Neutron | [[resources/tlcr/catalogue/neutron\|neutron]] |
+| How-To | [[resources/tlcr/catalogue/how_to\|how_to]] |
+| Course Readme | [[resources/tlcr/catalogue/course_readme\|course_readme]] |
+| Video to Atom | [[resources/tlcr/catalogue/video_to_atom\|video_to_atom]] |
+| Meeting Transcript | [[resources/tlcr/catalogue/meeting_transcript\|meeting_transcript]] |
+| Standard Operating Procedure | [[resources/tlcr/catalogue/standard_op_proc\|standard_op_proc]] |
+| Troubleshooting | [[resources/tlcr/catalogue/troubleshooting\|troubleshooting]] |
+| Text to Image | [[resources/tlcr/catalogue/t2i_schema_template\|t2i_schema_template]] |
+| Life and Philosophy | [[resources/tlcr/catalogue/life_and_philosophy\|life_and_philosophy]] |
+| Web Report | [[resources/tlcr/catalogue/web_report\|web_report]] |
+
+## Required Response Format
+
+Every generated response must be a complete, standalone Markdown document beginning with exactly one YAML document-properties block. All properties and sections from the selected template must be retained, even when a value is empty.

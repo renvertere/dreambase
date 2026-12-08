@@ -1,5 +1,5 @@
 ---
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 type: solution-assessment
 tags:
   - solution
@@ -18,9 +18,9 @@ stakeholders:
 
 ---
 
-# 0. Executive Summary
+## 0. Executive Summary
 
-## Recommendation
+### Recommendation
 
 > State the decision clearly:
 > - Approve
@@ -29,7 +29,7 @@ stakeholders:
 
 ---
 
-## Timeline Summary
+### Timeline Summary
 
 | Phase | Duration | Status |
 |---|---|---|
@@ -40,23 +40,23 @@ stakeholders:
 
 ---
 
-## Expected Outcome
+### Expected Outcome
 
-### Business Impact
-- 
+#### Business Impact
+-
 
-### Operational Impact
-- 
+#### Operational Impact
+-
 
-### Risk Reduction
-- 
+#### Risk Reduction
+-
 
-### Strategic Value
-- 
+#### Strategic Value
+-
 
 ---
 
-## Cost Summary
+### Cost Summary
 
 | Category | Estimated Cost | Notes |
 |---|---|---|
@@ -65,15 +65,15 @@ stakeholders:
 | Licensing | | |
 | Training | | |
 
-### Key Cost Drivers
+#### Key Cost Drivers
 
-- 
-- 
-- 
+-
+-
+-
 
 ---
 
-## Key Risks
+### Key Risks
 
 | Risk | Mitigation |
 |---|---|
@@ -82,7 +82,7 @@ stakeholders:
 
 ---
 
-## Decision Required
+### Decision Required
 
 > Clearly state:
 > - What needs approval
@@ -91,7 +91,7 @@ stakeholders:
 
 ---
 
-# 1. Problem Statement
+## 1. Problem Statement
 
 Define the problem or opportunity being addressed.
 
@@ -110,7 +110,7 @@ Questions this section should answer:
 
 ---
 
-# 2. Desired Outcome
+## 2. Desired Outcome
 
 Describe the target state the solution should achieve.
 
@@ -123,7 +123,7 @@ Include:
 
 ---
 
-# 3. Proposed Solution
+## 3. Proposed Solution
 
 Provide a clear narrative description of the proposed solution.
 
@@ -137,7 +137,7 @@ Avoid vendor or tool bias in this section.
 
 ---
 
-# 4. Solution Components
+## 4. Solution Components
 
 Describe the logical components of the solution, not just technologies.
 
@@ -156,7 +156,7 @@ Components may include:
 
 ---
 
-# 5. Operational Model
+## 5. Operational Model
 
 Describe how the solution will be operated and maintained.
 
@@ -175,7 +175,7 @@ Example questions:
 
 ---
 
-# 6. Benefits Assessment
+## 6. Benefits Assessment
 
 Describe the value delivered by the solution.
 
@@ -188,7 +188,7 @@ Describe the value delivered by the solution.
 
 ---
 
-# 7. Architectural Principles
+## 7. Architectural Principles
 
 List the design principles guiding the solution.
 
@@ -202,9 +202,9 @@ Examples:
 
 ---
 
-# 8. Implementation Plan
+## 8. Implementation Plan
 
-## Phase 1 — Discovery & Planning
+### Phase 1 — Discovery & Planning
 
 Activities:
 
@@ -224,7 +224,7 @@ Exit Criteria:
 
 ---
 
-## Phase 2 — Initial Implementation
+### Phase 2 — Initial Implementation
 
 Activities:
 
@@ -239,7 +239,7 @@ Exit Criteria:
 
 ---
 
-## Phase 3 — Controlled Deployment
+### Phase 3 — Controlled Deployment
 
 Activities:
 
@@ -253,7 +253,7 @@ Exit Criteria:
 
 ---
 
-## Phase 4 — Full Adoption
+### Phase 4 — Full Adoption
 
 Activities:
 
@@ -272,7 +272,7 @@ Exit Criteria:
 
 ---
 
-# 9. Risk Assessment
+## 9. Risk Assessment
 
 | Risk | Impact | Mitigation |
 |---|---|---|
@@ -283,7 +283,7 @@ Exit Criteria:
 
 ---
 
-# 10. Success Criteria
+## 10. Success Criteria
 
 Define measurable indicators of success.
 
@@ -296,7 +296,7 @@ Examples:
 
 ---
 
-# 11. Reference Materials
+## 11. Reference Materials
 
 List supporting documentation:
 
@@ -307,7 +307,7 @@ List supporting documentation:
 
 ---
 
-# 📋 Prompt for Use
+## 📋 Prompt for Use
 
 > I am going to provide you with a proposed solution, architecture idea, or technical strategy.
 > Please convert the information into the Solution Assessment Template.

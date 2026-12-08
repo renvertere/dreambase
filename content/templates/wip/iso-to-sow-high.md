@@ -4,25 +4,26 @@ The purpose of this atom is to convert a single policy requirement or closely re
 
 ### Output requirements
 
-1. Do NOT include document properties or YAML front matter.
-2. Render a SINGLE Markdown document with these sections in this exact order:
-   - \## Policy Inferred Name
+1. Render one complete, standalone Markdown document beginning with exactly one YAML document-properties block.
+2. Preserve every property shown in the template, use an empty value when the source does not provide one, and do not output Templater expressions.
+3. Render a SINGLE Markdown document with these sections in this exact order:
+   - `# <Policy Inferred Name>`
    - `## 💡 Technical Explanation`
    - `## 🧠 Layman Explanation`
    - `## 🛠️ Statements of Work`
    - `## 📜 Policy Evidence`
-3. Output every section in one response.
-4. Do NOT add additional headings, introductions, summaries, exercises, related notes, or trailing commentary.
-5. Keep the note as concise as possible while preserving enough information to:
+4. Output every section in one response.
+5. Do NOT add additional headings, introductions, summaries, exercises, related notes, or trailing commentary.
+6. Keep the note as concise as possible while preserving enough information to:
    - understand the policy requirement;
    - identify implementation work;
    - understand a plausible technical implementation;
    - validate the derived work against the original policy text.
-6. Use ONLY the supplied policy as the authoritative source for policy requirements.
-7. Do NOT invent requirements that are not supported by the supplied policy.
-8. Statements of Work may be inferred from the policy, but must represent work reasonably necessary to satisfy the quoted requirement.
-9. Technical examples are illustrative implementation approaches, NOT policy requirements.
-10. If the policy does not support a section, state this briefly rather than filling the gap with general knowledge.
+7. Use ONLY the supplied policy as the authoritative source for policy requirements.
+8. Do NOT invent requirements that are not supported by the supplied policy.
+9. Statements of Work may be inferred from the policy, but must represent work reasonably necessary to satisfy the quoted requirement.
+10. Technical examples are illustrative implementation approaches, NOT policy requirements.
+11. If the policy does not support a section, state this briefly rather than filling the gap with general knowledge.
 
 
 
@@ -93,6 +94,20 @@ Repeat only when an additional quotation is required.
 ---
 
 ## Template
+
+---
+title: "<Policy Inferred Name>"
+type: iso-policy-atom
+tags:
+  - iso
+  - policy
+  - sow
+source:
+policy_reference:
+created: YYYY-MM-DD
+---
+
+# <Policy Inferred Name>
 
 ## 💡 Technical Explanation
 

@@ -205,7 +205,25 @@ Before finalising:
 
 ## 5. Mandatory Output Structure
 
-Produce the following sections in the exact order.
+Produce one complete, standalone Markdown document. Begin with exactly one YAML document-properties block, then produce the following sections in the exact order. Do not wrap the document in an outer code fence or add commentary outside it.
+
+Use these document properties:
+
+```yaml
+---
+title: "<Policy Title> Implementation Requirements"
+type: iso-policy-to-sow
+tags:
+  - iso
+  - policy
+  - sow
+source:
+policy_reference:
+created: YYYY-MM-DD
+---
+```
+
+Preserve every property. Use an empty value when the source does not provide one.
 
 ### ## 🧾 Summary
 

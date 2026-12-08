@@ -1,5 +1,5 @@
 ---
-title: '"<% tp.file.title %>"'
+title: <% JSON.stringify(tp.file.title) %>
 type: how_to
 tags:
   - guide
@@ -20,7 +20,7 @@ related:
 
 ## 🧑‍💻 Steps
 
-1. **Steps ** — Describe the action  
+1. **Steps ** — Describe the action
    ```sql
    # Command or configuration here
 ```

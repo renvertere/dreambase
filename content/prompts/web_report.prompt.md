@@ -4,9 +4,8 @@ You are filling out a **“web_report”** note — a structured investigation e
 
 **Output requirements (strict):**
 
-1. **Do NOT include the document properties (the YAML block between `---` and `---`).** Obsidian generates this automatically.
-2. Render a **SINGLE markdown document** with these exact sections, in this exact order:
-    - # 🧾 Investigation Report
+1. Generate one complete, standalone, Obsidian-compatible Markdown document beginning with exactly one YAML document-properties block. Preserve every property from `web_report_template.md`, resolve all Templater expressions, and do not omit empty properties.
+2. After the properties and one top-level title, render these sections in this exact order:
     - ## 🧭 Overview
     - ## 📑 Findings
     - ## 🧩 Evidence Table
@@ -19,7 +18,7 @@ You are filling out a **“web_report”** note — a structured investigation e
     - ## 🧮 Global Confidence
     - ## 🚨 Alerts
 3. Output **all sections in one response.** Do not wait for confirmation.
-4. **Do NOT** add any extra headings, preambles, or trailing prose outside these sections.
+4. **Do NOT** add headings beyond the required top-level title and listed sections, or commentary outside the document.
 5. Do **not** wrap the whole document in a code block.
 6. Use fenced code blocks **inside sections only** when needed (e.g., tables, citation snippets).
 7. If a section would be empty, include a short placeholder line starting with “>”.
@@ -41,7 +40,6 @@ You are filling out a **“web_report”** note — a structured investigation e
     > - **Confidence:** how confident we are that the claim is correct (0–100%).
     > - **Importance:** how much this claim matters to the report’s conclusion (1–5).
     > - **Decision Rule:** note used to accept or reject evidence.
-    > - 
 - **🧠 Source Annotations** — Describe each source (`[S#]`): type, credibility, authorship score, and rationale.
     > **Legend:**
     > - **Authorship Score (0.0–1.0):** likelihood of being human-written (1.0 = confirmed human).
@@ -53,12 +51,12 @@ You are filling out a **“web_report”** note — a structured investigation e
     > **Legend:**
     > - **Risk:** how trustworthy each group of sources is.
     > - **Confidence:** how sure we are about the claims they support.
-    > - **Global Confidence:** overall reliability after balancing confidence and importance.    
+    > - **Global Confidence:** overall reliability after balancing confidence and importance.
 - **🗂️ Appendix A – Artifacts** — Attach or reference screenshots, timestamps, SHA-256 hashes, and source IDs.
 - **🔍 Appendix B – Search Log** — Record search engines, queries, inclusions, and exclusions.
 - **🧮 Global Confidence** — Present the final overall reliability score.
-    > **Legend:**  
-    > Global Confidence = combined score showing how solid the full report is after giving more influence to more important claims.  
+    > **Legend:**
+    > Global Confidence = combined score showing how solid the full report is after giving more influence to more important claims.
     > Plain formula: higher-importance facts count more toward the overall confidence.
 - **🚨 Alerts** — List claims with Risk ≥ Medium or Confidence < 70.
     > Provide a one-line note on why it’s flagged and what verification step is required.
@@ -81,18 +79,18 @@ You are filling out a **“web_report”** note — a structured investigation e
     - **Recency** (how current or outdated)
     - **Quality** (Primary, Secondary, Forum)
     - **Agreement** (number and alignment of independent sources)
-- **Risk and Confidence are not inverses.**  
+- **Risk and Confidence are not inverses.**
     Low-risk evidence can yield low confidence if incomplete; medium-risk evidence can yield high confidence if corroborated.
 - **Source Risk** and **Claim Risk** must be evaluated separately.
     - **Source Risk** reflects potential bias or unreliability of the _source_.
     - **Claim Risk** reflects how likely the _claim itself_ is to mislead based on the complete evidence bundle.
     > **Important:** A source can be Low Risk while the claim it supports is Medium or High Risk (e.g., outdated, indirect, incomplete, or poorly corroborated evidence).
-- **Claim Risk Definition:**  
-    Claim Risk evaluates how likely the claim itself is to mislead based on the totality of evidence (directness, independence, recency, quality, agreement).  
+- **Claim Risk Definition:**
+    Claim Risk evaluates how likely the claim itself is to mislead based on the totality of evidence (directness, independence, recency, quality, agreement).
     It is distinct from Source Risk and must be scored separately.
-- **Each Confidence Score must include a one-line justification** using this format:  
+- **Each Confidence Score must include a one-line justification** using this format:
     `Justification: {Directness: } • {Independence: } • {Recency: } • {Quality: } • {Agreement: }`
-- **Importance weighting must be explicit.**  
+- **Importance weighting must be explicit.**
     A lower-confidence but high-importance claim may influence the overall conclusion more strongly.
 - The **Global Confidence** score is the weighted blend of all claim confidences, giving more weight to more important claims.
     > Plain meaning: it shows how solid the report looks after balancing all evidence.

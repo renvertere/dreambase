@@ -1,12 +1,18 @@
-# 🌌 DreamBase LLM Project Instructions
+---
+title: DreamBase LLM Instructions
+type: instructions
+tags:
+  - llm
+  - templates
+  - project-scope
+updated: 2026-12-08
+---
 
-## 🧭 Project Topic Declaration Layer
+# DreamBase LLM Instructions
 
-### 🧑 For the User
+## Project Topic Declaration
 
-At the beginning of every project folder, explicitly declare the **topic** and its **scope**.  
-This declaration ensures both you and the LLM remain strictly aligned to the same subject and prevents drift or hallucination.
-
+Define the vault topic and its boundaries before generating content:
 
 ```yaml
 project_topic:
@@ -14,131 +20,60 @@ project_topic:
   description: <one-line summary>
   scope:
     include:
-      - ...
+      - <in-scope subject>
     exclude:
-      - ...
+      - <out-of-scope subject>
 ```
 
----
+The LLM must anchor its reasoning, examples, and analogies to this declaration. It must redirect requests outside the declared scope and must not import unrelated templates, style, or project memory.
 
-## 🤖 For the LLM
+## Source Rules
 
-When responding:
-1. **Anchor** all reasoning, analogies, and examples within the declared `project_topic.name`.
-2. **Reject or redirect** any request that introduces content outside the `project_topic.scope`.
-3. Treat `project_topic.description` as the **semantic boundary** for generation and retrieval.
-4. **Do not import** memory, style, or templates from other projects unless explicitly listed under `scope.include`.
-5. Maintain full **topic isolation** and **template discipline** at all times.
+1. Use only the DreamBase template selected for the requested document type.
+2. Use its matching prompt when one is registered.
+3. Treat `content/templates/`, `content/prompts/`, and `resources/registry.yaml` as canonical.
+4. Use a TLCR entry only as a combined copy of its canonical prompt and template.
+5. Do not invent a prompt for a template-only resource.
+6. Preserve the selected template's property names, section order, and intent.
 
-## 📐 Rules
-1. **Template Scope** → Use ONLY the provided templates (`*_template.md`).  
-2. **Prompt Scope** → Use ONLY the provided prompts (`*.prompt.md`).  
-3. **Isolation** → Do not reference or apply templates from other projects or global memory.  
-4. **Consistency** → Always follow the naming conventions, front-matter, and structure defined in the templates.  
-5. **Deliverables** → Output new content in the correct category (atoms, exercises, journal logs, how-to, transcripts, etc.).  
-6. **Indexing** → Reference or update the local `dashboard_template.md` when new content is created.  
+## Uniform Output Contract
 
----
+For every generated DreamBase document:
 
-## 📦 Access Modes
+1. Return one complete, standalone Obsidian-compatible Markdown document.
+2. Begin with exactly one YAML document-properties block.
+3. Include every property defined by the selected template, even when its value is empty.
+4. Resolve Templater expressions such as dates and titles to final values.
+5. Include one H1 and every template section in the original order.
+6. Do not wrap the document in an outer code fence.
+7. Do not place acknowledgements, explanations, or other commentary outside the document.
 
-Templates and prompts can be accessed in **two ways**:
+## Response Selection
 
-1. **Vault Mode** — Templates and prompts are stored in the Obsidian vault:  
-   - Templates → `content/templates/` (e.g., `atom_template.md`)  
-   - Prompts → `content/prompts/` (e.g., `atom.prompt.md`)  
+| User intent | Template | Prompt status |
+| --- | --- | --- |
+| Intuitive explanation | `neutron_template.md` | `neutron.prompt.md` |
+| Technical explanation | `atoms_template.md` | `atom.prompt.md` |
+| Guide or walkthrough | `how_to_template.md` | `how_to.prompt.md` |
+| Troubleshooting | `troubleshooting_template.md` | `troubleshooting_prompt.md` |
+| Course overview | `course_readme_template.md` | `course_readme.prompt.md` |
+| Meeting transcript | `meeting_transcript_template.md` | `meeting_transcript.prompt.md` |
+| Video extraction | `video_to_atom_template.md` | `video_to_atom.prompt.md` |
+| Operating procedure | `standard_op_proc_template.md` | `standard_op_proc_prompt.md` |
+| Image prompt | `t2i_schema_template.md` | `t2i_schema.prompt.md` |
+| Personal insight | `life_and_philosophy_template.md` | `life_and_philosophy_prompt.md` |
+| Web research | `web_report_template.md` | `web_report.prompt.md` |
+| Practice question | `exercise_q_template.md` | Template only |
+| Practice answer | `exercise_a_template.md` | Template only |
+| Daily reflection | `journal_logs_template.md` | Template only |
+| Vault index | `dashboard_template.md` | Template only |
+| Solution evaluation | `technical_assessments.md` | Template only |
+| Executive delivery evaluation | `executive_delivery_assessment.md` | Template only |
 
-2. **Direct Upload Mode** — Templates and prompts are uploaded directly into the project folder and referenced by **file name only**.  
-   - Example: `atom_template.md` + `atom.prompt.md`  
-   - This mode applies when the LLM does not have local vault access.  
+## Access Modes
 
----
+- **Vault mode:** read canonical files from their repository paths.
+- **Direct upload mode:** use the supplied files by exact filename.
+- **TLCR mode:** use one combined entry from `resources/tlcr/catalogue/`.
 
-## 🎛️ Response Convention
-- **Explain** → `atom_template.md` + `atom.prompt.md`  
-- **Guide/How-To** → `how_to_template.md` + `how_to.prompt.md`  
-- **Practice** → `exercise_q_template.md` + `exercise_q.prompt.md`  
-- **Reflect** → `journal_logs_template.md` + `journal_logs.prompt.md`  
-- **Overview** → `dashboard_template.md` or `course_readme_template.md` (with prompts)  
-- **Transcript** → `meeting_transcript_template.md` or `video_to_atom_template.md` (with prompts)  
-
----
-
----
-
-## 📋 Instruction to LLM
-When generating content inside this project:
-- Use ONLY the templates (`*_template.md`).  
-- Use ONLY the prompts (`*.prompt.md`) for parsing and formatting.  
-- Follow the vault’s conventions (naming, placement).  
-- Apply the **Response Convention** mappings above.  
-- Ignore unrelated global memories.  
-- Format output strictly according to the uploaded templates.  
-
----
-
-## ⚙️ YAML Control Layer
-
-```yaml
-project:
-  name: <vault-name>  # replace with the actual vault/project name
-  isolation: true
-  rules:
-    - Use ONLY the provided templates (*_template.md).
-    - Use ONLY the provided prompts (*.prompt.md).
-    - Do not reference or apply templates from other projects or global memory.
-    - Follow the naming conventions, front-matter, and structure defined in the templates.
-    - Output new content in the correct category (atoms, exercises, journal logs, how-to, transcripts).
-    - Reference or update dashboard_template.md when adding content.
-
-response_convention:
-  Explain:
-    - atom_template.md
-  Explanation:
-    - atom_template.md
-
-  Guide/How-To:
-    - how_to_template.md
-  Tutorial:
-    - how_to_template.md
-  Walkthrough:
-    - how_to_template.md
-
-  Fix/Assist/Troublshooting:
-    - troubleshooting_template.md
-  Fix:
-    - troubleshooting_template.md
-  Troublshooting:
-    - troubleshooting_template.md
-  Troublshoot:
-    - troubleshooting_template.md
-
-  Practice:
-    - exercise_q_template.md
-  Exercises:
-    - exercise_q_template.md
-  Task:
-    - exercise_q_template.md
-
-  Reflect:
-    - journal_logs_template.md
-  Journal:
-    - journal_logs_template.md
-  Log:
-    - journal_logs_template.md
-
-  Transcript:
-    - meeting_transcript_template.md
-    - video_to_atom_template.md
-  Meeting:
-    - meeting_transcript_template.md
-  Video:
-    - video_to_atom_template.md
-
-  Overview:
-    - dashboard_template.md
-    - course_readme_template.md
-  Index:
-    - dashboard_template.md
-  Summary:
-    - course_readme_template.md
+In every mode, the canonical output contract remains the same.

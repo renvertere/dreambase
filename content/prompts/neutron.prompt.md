@@ -4,12 +4,12 @@ A Neutron is a simplified representation of an Atom, intended to facilitate conc
 
 **Output requirements (strict):**
 
-1. Include the document properties (the YAML block between `---` and `---`).
-2. Render a SINGLE Markdown document with these sections in THIS exact order:
+1. Generate one complete, standalone, Obsidian-compatible Markdown document beginning with exactly one YAML document-properties block. Preserve every property from `neutron_template.md`, resolve all Templater expressions, and do not omit empty properties.
+2. After the properties and one top-level title, render these sections in THIS exact order:
     - `## 🧠 Explanation`
     - `## 👁️ Whiteboard Illustration`
     - `## 🔗 Related`
-3. Output all applicable sections now in one response. Do NOT wait for confirmation.
+3. Output every listed section now in one response. Do NOT wait for confirmation.
 4. Do NOT add any extra headings, prose, or introductory or concluding text outside those sections, except for the SVG download link.
 5. Do NOT wrap the entire document in a code block.
 6. Keep Markdown valid and unbroken.
@@ -17,7 +17,7 @@ A Neutron is a simplified representation of an Atom, intended to facilitate conc
 **Explanation requirements (strict):**
 
 7. The “## 🧠 Explanation” section MUST:
-    
+
     - Explain the concept in layman-friendly language.
     - Be clear, simple, concise, and relatable without being childish.
     - Assume no prior technical knowledge of the concept.
@@ -36,9 +36,9 @@ A Neutron is a simplified representation of an Atom, intended to facilitate conc
 
 **Whiteboard Illustration requirements (strict):**
 
-9. The “## 👁️ Whiteboard Illustration” section is conditional.
-    - Include it ONLY when an illustration materially improves conceptual understanding.
-    - Omit the entire section when an illustration is unnecessary.
+9. The contents of the “## 👁️ Whiteboard Illustration” section are conditional, but the section itself is required.
+    - Generate an illustration ONLY when it materially improves conceptual understanding.
+    - When an illustration is unnecessary or file generation is unavailable, retain the section and state that briefly.
     - Do NOT generate an illustration for decorative purposes.
 10. When an illustration is appropriate, it MUST:
 - Be generated as an actual, standalone SVG file.
@@ -55,7 +55,7 @@ A Neutron is a simplified representation of an Atom, intended to facilitate conc
 - Provide the SVG download link directly beneath the embedded reference in the response.
 - Do NOT substitute Mermaid, ASCII diagrams, screenshots, or raster images for the SVG.
 - Do NOT output raw SVG source code within the note.
-- If file generation is unavailable, omit the illustration section rather than referencing a nonexistent file.
+- If file generation is unavailable, do not reference a nonexistent file.
 
 **Related section requirements (strict):**
 
@@ -93,7 +93,6 @@ A Neutron should contain only what is necessary to understand a concept, not eve
 - Do not include this prompt in the output.
 - Do not expand the Neutron into an Atom.
 - Do not include unnecessary information.
-- Do not include document properties.
 
 ---
 

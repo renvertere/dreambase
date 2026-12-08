@@ -1,5 +1,5 @@
 ---
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 type: t2i_prompt
 tags:
   - comfyui
@@ -11,14 +11,14 @@ version: "1.0"
 ---
 # 🎨 T2I Schema Template — <% tp.file.title %>
 
-> This document standardizes your text-to-image prompt 
+> This document standardizes your text-to-image prompt
 > into structured nodes for most vision models.
 
 ---
 
 ## 🧠 **1. Rendered Table**
 
-> The **Rendered Table** is a visual, human-readable breakdown of your prompt.  
+> The **Rendered Table** is a visual, human-readable breakdown of your prompt.
 
 | **Node Category**                                 | **Keywords / Elements**        | **Tags**                                                  |
 | ------------------------------------------------- | ------------------------------ | --------------------------------------------------------- |
@@ -50,4 +50,3 @@ Hyper-realistic, 16k resolution, intricate details, (masterpiece, award winning 
 
 <lora:ral-drp:0.35> ral-drp <lora:WildcardX-XL-Detail-Enhancer:0.95> <lora:xl_more_art-full_v1:0.285> <lora:zavy-bcklt-sdxl:0.25> zavy-bcklt <lora:RMSDXL_Creative:0.24> <lora:add-detail-xl:1> <lora:MJ52:0.285>
 ```
-

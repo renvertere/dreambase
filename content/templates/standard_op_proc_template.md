@@ -1,25 +1,25 @@
 ---
-title: "<% tp.file.title %>"
+title: <% JSON.stringify(tp.file.title) %>
 type: sop
 tags:
   - sop
   - procedure
   - operations
 created: <% tp.date.now("YYYY-MM-DD") %>
-review_date: 
-owner: 
-approver: 
+review_date:
+owner:
+approver:
 version: 1.0
 ---
 # 📋 Standard Operating Procedure — <% tp.file.title %>
 
 ## 🧾 Purpose
 > State **why this SOP exists** and what objective it supports.
-> Example: “This SOP defines the process for performing a nightly backup of the production Database to ensure business continuity and compliance with data retention policies.”  
+> Example: “This SOP defines the process for performing a nightly backup of the production Database to ensure business continuity and compliance with data retention policies.”
 
 ## 📍 Scope
 > Define where this procedure applies, to whom, and under what conditions.
-> Example: “This procedure applies to all Database instances managed by the DBA team in the production environment. It does not cover non-production systems such as dev/test databases.”  
+> Example: “This procedure applies to all Database instances managed by the DBA team in the production environment. It does not cover non-production systems such as dev/test databases.”
 
 
 ## 🧰 Prerequisites
@@ -30,7 +30,7 @@ version: 1.0
 
 ## 🧑‍💻 Procedure
 
-1. **Step 1** — Detailed instruction  
+1. **Step 1** — Detailed instruction
    ```bash
    # Example command or configuration
    ```
@@ -67,7 +67,7 @@ version: 1.0
 
 ## ⏱ Benchmark / Time Indicator
 
-> Record the **expected duration** of the procedure and track **actual completion times** each time the SOP is used.  
+> Record the **expected duration** of the procedure and track **actual completion times** each time the SOP is used.
 > Example: “Expected: 45 minutes. Actual: ___ minutes.”
 
 |Date|Executor|Expected Duration|Actual Duration|Notes|

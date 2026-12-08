@@ -1,5 +1,5 @@
 ---
-title: ' "<% tp.date.now("YYYY-MM-DD") %>"'
+title: <% JSON.stringify(tp.date.now("YYYY-MM-DD")) %>
 type: daily-log
 tags:
   - daily
@@ -12,9 +12,9 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 ## 📝 Objectives
 > What are the key goals for today?
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ]
+- [ ]
+- [ ]
 
 ---
 
@@ -22,8 +22,8 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 > Record what you studied, watched, or reviewed.
 
 - [[Course or Topic Name]]
-  - Module: 
-  - Takeaway: 
+  - Module:
+  - Takeaway:
 - Notes Created: [[Concept Note]], [[How-To Guide]]
 
 ---
@@ -31,34 +31,34 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 ## 🛠️ Work / Projects
 > Notes on progress made in technical work or experiments
 
-- 
-- 
-- 
+-
+-
+-
 
 ---
 
 ## 💬 Fleeting Notes
 > Capture ideas, thoughts, or observations without commitment
 
-- 
-- 
-- 
+-
+-
+-
 
 ---
 
 ## ✅ Completed Today
-- [x] 
-- [x] 
-- [x] 
+- [x]
+- [x]
+- [x]
 
 ---
 
 ## 🔁 Carry Over / Blockers
-> What needs to be moved to tomorrow?  
+> What needs to be moved to tomorrow?
 > What got in the way?
 
-- [ ] 
-- [ ] 
+- [ ]
+- [ ]
 
 ---
 
@@ -72,5 +72,5 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 ## 🌙 End-of-Day Summary
 > How did the day go? What will you focus on tomorrow?
 
-- 
-- 
+-
+-
