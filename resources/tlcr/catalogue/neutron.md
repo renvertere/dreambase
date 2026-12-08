@@ -6,7 +6,7 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
 
 **Output requirements (strict):**
 
-1. Do NOT include the document properties (YAML frontmatter). Obsidian generates these automatically.
+1. Include the document properties (YAML frontmatter).
 2. Render a SINGLE Markdown document with the following sections in this exact order:
     - `## 🧠 Explanation`
     - `## 👁️ Whiteboard Illustration` (conditional)
@@ -120,7 +120,6 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
 
 - Do not include this prompt in the output.
 - Do not expand the Neutron into an Atom.
-- Do not include document properties.
 - Do not sacrifice simplicity for completeness.
 - Stop when the concept is understood.
 

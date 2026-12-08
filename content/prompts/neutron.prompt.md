@@ -4,7 +4,7 @@ A Neutron is a simplified representation of an Atom, intended to facilitate conc
 
 **Output requirements (strict):**
 
-1. Do NOT include the document properties (the YAML block between `---` and `---`). Obsidian generates this automatically.
+1. Include the document properties (the YAML block between `---` and `---`).
 2. Render a SINGLE Markdown document with these sections in THIS exact order:
     - `## 🧠 Explanation`
     - `## 👁️ Whiteboard Illustration`

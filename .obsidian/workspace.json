@@ -171,11 +171,11 @@
   },
   "active": "7d68787a71dc512a",
   "lastOpenFiles": [
+    "content/templates/neutron_template.md",
+    "content/prompts/neutron.prompt.md",
     "resources/tlcr/catalogue/neutron.md",
     "content/prompts/atom.prompt.md",
-    "content/templates/neutron_template.md",
     "resources/tlcr/catalogue/atoms.md",
-    "content/prompts/neutron.prompt.md",
     "content/knowledgebase/transcripts/video_tutorials/gitkeep_vidtuts.md",
     "content/knowledgebase/transcripts/meetings/gitkeep_meetings.md",
     "content/knowledgebase/neutrons/gitkeep_neutrons.md",
