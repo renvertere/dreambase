@@ -171,11 +171,12 @@
   },
   "active": "7d68787a71dc512a",
   "lastOpenFiles": [
+    "content/templates/neutron_template.md",
+    "content/templates/standard_op_proc_template.md",
+    "resources/tlcr/catalogue/neutron.md",
     "resources/registry.yaml~",
     "resources/registry.yaml.md",
     "resources/registry.yaml",
-    "resources/tlcr/catalogue/neutron.md",
-    "content/templates/neutron_template.md",
     "content/prompts/neutron.prompt.md",
     "content/prompts/atom.prompt.md",
     "resources/tlcr/catalogue/atoms.md",
@@ -208,7 +209,6 @@
     "resources/img/project_instructions.gif",
     "resources/documents",
     "resources/template_overview/breakdowns",
-    "resources/template_overview",
-    "resources/img/placeholder.file"
+    "resources/template_overview"
   ]
 }

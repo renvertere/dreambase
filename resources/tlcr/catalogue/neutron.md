@@ -1,30 +1,52 @@
 You are filling out a “neutron” note.
 
-You are filling out a “neutron” note.
-
 A Neutron is a conceptual abstraction intended to establish intuitive understanding through relatable, real-world explanations. It is not a simplified technical document.
 
 **Output requirements (strict):**
 
-1. Include the document properties (YAML frontmatter).
-2. Render a SINGLE Markdown document with the following sections in this exact order:
+1. Generate a complete, standalone, Obsidian-compatible Markdown document.
+2. The document MUST begin with exactly one YAML frontmatter block, enclosed by `---` delimiters.
+3. Document properties are mandatory and MUST NOT be omitted.
+4. Preserve all property names and their ordering as defined in the registered template.
+5. Resolve all Obsidian Templater expressions into actual values before generating the document.
+    - `id`: Current generation date and time in `YYYYMMDDHHmm` format.
+    - `title`: Actual concept title.
+    - `type`: `neutron`.
+    - `tags`: Preserve the template's default tags.
+    - `source`: Populate when applicable; otherwise leave empty.
+    - `aliases`: Include recognized alternative names or abbreviations; otherwise use an empty list.
+    - `related`: Preserve the property even when empty.
+    - `created`: Current generation date in `YYYY-MM-DD` format.
+6. Do NOT output unresolved Templater expressions such as `<% tp.file.title %>`.
+    
+7. Render the document in the following exact order:
+    
+    - YAML frontmatter (mandatory)
+    - `# Concept Title`
     - `## 🧠 Explanation`
     - `## 👁️ Whiteboard Illustration` (conditional)
     - `## 🔗 Related`
-3. Output all applicable sections in one response.
-4. Do NOT add headings, introductory prose, conclusions or commentary outside the specified sections, except for the SVG download link.
-5. Do NOT wrap the entire document in a code block.
-6. Keep Markdown valid and unbroken.
+8. Output all applicable sections in one response without waiting for confirmation.
+9. Do NOT add headings, introductory prose, conclusions or commentary outside the specified document structure.
+10. Generate a downloadable `.md` file containing the complete document, including its YAML frontmatter.
+11. When displaying the note within the response, preserve the document properties.
+12. Before delivery, validate that:
+    - Exactly one YAML frontmatter block exists.
+    - All required properties are present.
+    - All generated property values are valid YAML.
+    - No unresolved Templater expressions remain.
+    - The document title and required sections are present.
+13. A Neutron without its document properties is an incomplete and invalid output.
 
 **Explanation requirements (strict):**
 
-7. The explanation MUST communicate:
+14. The explanation MUST communicate:
     - What the concept represents. 
     - Why it exists or what problem it addresses.
     - How it relates to something familiar in the real world.
-8. Prioritize intuitive understanding over technical completeness.
-9. Where appropriate, introduce a familiar real-world analogy and then connect it directly to the concept.
-10. The explanation MUST:
+15. Prioritize intuitive understanding over technical completeness.
+16. Where appropriate, introduce a familiar real-world analogy and then connect it directly to the concept.
+17. The explanation MUST:
 - Use everyday language.
 - Assume no prior technical knowledge.
 - Remain concise and relatable without being childish.
@@ -32,9 +54,8 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
 - Contain no more than two short paragraphs.
 - Not exceed 80 words.
 
-11. The word limit is a maximum, not a target. Use fewer words whenever sufficient.
-    
-12. Do NOT include:
+18. The word limit is a maximum, not a target. Use fewer words whenever sufficient. 
+19. Do NOT include:
 
 - Technical definitions.
 - Technical terminology unless unavoidable.
@@ -49,10 +70,8 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
 - Edge cases or limitations.
 - Historical context.
 - Repetitive explanations or concluding summaries.
-
-11. Do NOT explain a secondary concept merely because it is associated with the primary concept. Place relevant secondary concepts in the Related section instead.
-
-12. Once intuitive understanding has been established, stop explaining.
+20. Do NOT explain a secondary concept merely because it is associated with the primary concept. Place relevant secondary concepts in the Related section instead.
+21. Once intuitive understanding has been established, stop explaining.
 
 **Whiteboard Illustration requirements (strict):**
 
