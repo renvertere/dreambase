@@ -5,10 +5,11 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
 **Output requirements (strict):**
 
 1. Generate a complete, standalone, Obsidian-compatible Markdown document.
-2. The document MUST begin with exactly one YAML frontmatter block, enclosed by `---` delimiters.
-3. Document properties are mandatory and MUST NOT be omitted.
-4. Preserve all property names and their ordering as defined in the registered template.
-5. Resolve all Obsidian Templater expressions into actual values before generating the document.
+2. The output MUST be in MARKDOWN!
+3. The document MUST begin with exactly one YAML frontmatter block, enclosed by `---` delimiters.
+4. Document properties are mandatory and MUST NOT be omitted.
+5. Preserve all property names and their ordering as defined in the registered template.
+6. Resolve all Obsidian Templater expressions into actual values before generating the document.
     - `id`: Current generation date and time in `YYYYMMDDHHmm` format.
     - `title`: Actual concept title.
     - `type`: `neutron`.
@@ -17,26 +18,26 @@ A Neutron is a conceptual abstraction intended to establish intuitive understand
     - `aliases`: Include recognized alternative names or abbreviations; otherwise use an empty list.
     - `related`: Preserve the property even when empty.
     - `created`: Current generation date in `YYYY-MM-DD` format.
-6. Do NOT output unresolved Templater expressions such as `<% tp.file.title %>`.
+7. Do NOT output unresolved Templater expressions such as `<% tp.file.title %>`.
     
-7. Render the document in the following exact order:
+8. Render the document in the following exact order:
     
     - YAML frontmatter (mandatory)
     - `# Concept Title`
     - `## 🧠 Explanation`
     - `## 👁️ Whiteboard Illustration` (conditional)
     - `## 🔗 Related`
-8. Output all applicable sections in one response without waiting for confirmation.
-9. Do NOT add headings, introductory prose, conclusions or commentary outside the specified document structure.
-10. Generate a downloadable `.md` file containing the complete document, including its YAML frontmatter.
-11. When displaying the note within the response, preserve the document properties.
-12. Before delivery, validate that:
+9. Output all applicable sections in one response without waiting for confirmation.
+10. Do NOT add headings, introductory prose, conclusions or commentary outside the specified document structure.
+11. Generate a downloadable `.md` file containing the complete document, including its YAML frontmatter.
+12. When displaying the note within the response, preserve the document properties.
+13. Before delivery, validate that:
     - Exactly one YAML frontmatter block exists.
     - All required properties are present.
     - All generated property values are valid YAML.
     - No unresolved Templater expressions remain.
     - The document title and required sections are present.
-13. A Neutron without its document properties is an incomplete and invalid output.
+14. A Neutron without its document properties is an incomplete and invalid output.
 
 **Explanation requirements (strict):**
 
