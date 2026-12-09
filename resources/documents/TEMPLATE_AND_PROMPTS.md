@@ -55,6 +55,7 @@ Every prompt-backed response must:
 3. Preserve every property from the selected template, including properties with empty values.
 4. Resolve all Templater expressions to final values instead of returning template code.
 5. Include one H1 and every section from the selected template in the same order.
-6. Avoid an outer code fence and any commentary outside the document.
+6. Place the entire note inside exactly one four-backtick outer `markdown` fence so it is delivered as literal source.
+7. Permit nothing outside the fence except an actual supporting-asset download link.
 
 Template-only resources remain valid and may be filled directly in Obsidian.

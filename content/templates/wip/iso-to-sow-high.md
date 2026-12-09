@@ -4,7 +4,7 @@ The purpose of this atom is to convert a single policy requirement or closely re
 
 ### Output requirements
 
-1. Render one complete, standalone Markdown document beginning with exactly one YAML document-properties block.
+1. Render one complete, standalone document as literal Markdown source inside exactly one four-backtick outer `markdown` fence. Begin the note inside that fence with exactly one YAML document-properties block.
 2. Preserve every property shown in the template, use an empty value when the source does not provide one, and do not output Templater expressions.
 3. Render a SINGLE Markdown document with these sections in this exact order:
    - `# <Policy Inferred Name>`

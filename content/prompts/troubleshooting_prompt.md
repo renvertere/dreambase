@@ -1,3 +1,14 @@
+## Absolute Markdown Output Contract
+
+- Return the completed note as literal Markdown source inside exactly one outer fenced code block with the `markdown` language identifier.
+- Use four backticks for the outer opening and closing fences so any triple-backtick code blocks inside the note remain literal and unbroken.
+- Place the complete note—including its YAML document properties—inside that one outer fence.
+- Do not render the note as conversational Markdown, split it across outer fences, or provide it as a downloadable file unless explicitly requested.
+- Preserve headings, indentation, whitespace, wikilinks, attachment references, and internal code fences.
+- Do not add introductory or concluding commentary.
+- A supporting asset download link may appear after the closing fence when an asset was actually generated; no other content may appear outside it.
+- Before delivery, verify the outer fence, YAML properties, required sections, and Obsidian syntax, and correct any violation.
+
 I am going to provide you with an error message, failure log, or help request.
 Please parse it into the above Troubleshooting template.
 
@@ -12,7 +23,7 @@ Please parse it into the above Troubleshooting template.
 7) Provide a **step-by-step practical solution**.
 8) Add a verification section showing how to confirm resolution.
 9) Link to related notes if applicable.
-10) Do not wrap the document in an outer code fence or add commentary outside it.
+10) Deliver the document according to the Absolute Markdown Output Contract.
 
 ## **Output**
 - Now, using the above rules, produce the troubleshooting guide.

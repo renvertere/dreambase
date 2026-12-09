@@ -41,7 +41,7 @@ DreamBase does not require application code or repository scripts. The optional 
 
 ## Required Output
 
-The response must begin with exactly one YAML document-properties block and include the entire selected template. Every property must remain present, even when empty. Templater expressions must be resolved, and no commentary may appear outside the Markdown document.
+The response must deliver the note as literal source inside exactly one four-backtick outer `markdown` fence. Inside that fence, the note must begin with YAML document properties and include the entire selected template. Only an actual supporting-asset download link may appear after the closing fence.
 
 ## Project Scope
 

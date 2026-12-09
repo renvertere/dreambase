@@ -1,3 +1,14 @@
+## Absolute Markdown Output Contract
+
+- Return the completed note as literal Markdown source inside exactly one outer fenced code block with the `markdown` language identifier.
+- Use four backticks for the outer opening and closing fences so any triple-backtick code blocks inside the note remain literal and unbroken.
+- Place the complete note—including its YAML document properties—inside that one outer fence.
+- Do not render the note as conversational Markdown, split it across outer fences, or provide it as a downloadable file unless explicitly requested.
+- Preserve headings, indentation, whitespace, wikilinks, attachment references, and internal code fences.
+- Do not add introductory or concluding commentary.
+- A supporting asset download link may appear after the closing fence when an asset was actually generated; no other content may appear outside it.
+- Before delivery, verify the outer fence, YAML properties, required sections, and Obsidian syntax, and correct any violation.
+
 You are filling out an “atom” note.
 
 Output requirements (strict):
@@ -12,8 +23,7 @@ Output requirements (strict):
    - ## 🎯 Exercise
 3) Output EVERY section now in one response. Do NOT wait for confirmation.
 4) Do NOT add headings beyond the required top-level title and listed sections, or commentary outside the document.
-5) Do NOT wrap the entire document in a code block.
-   - Fenced code blocks are allowed ONLY for non-LaTeX examples (e.g., sql, yaml, python, bash).
+5) Fenced code blocks inside the note are allowed ONLY for non-LaTeX examples (e.g., sql, yaml, python, bash).
 6) If a section would be empty, include a brief placeholder line starting with “>”.
 7) Keep markdown valid and unbroken.
 

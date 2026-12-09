@@ -36,17 +36,51 @@ The LLM must anchor its reasoning, examples, and analogies to this declaration. 
 5. Do not invent a prompt for a template-only resource.
 6. Preserve the selected template's property names, section order, and intent.
 
-## Uniform Output Contract
+## Absolute Markdown Output Contract
 
 For every generated DreamBase document:
 
-1. Return one complete, standalone Obsidian-compatible Markdown document.
-2. Begin with exactly one YAML document-properties block.
-3. Include every property defined by the selected template, even when its value is empty.
-4. Resolve Templater expressions such as dates and titles to final values.
-5. Include one H1 and every template section in the original order.
-6. Do not wrap the document in an outer code fence.
-7. Do not place acknowledgements, explanations, or other commentary outside the document.
+1. Return one complete, standalone Obsidian-compatible document as literal Markdown source.
+2. Enclose the entire note in exactly one outer fenced code block with the `markdown` language identifier.
+3. Use four backticks for the outer fences so internal triple-backtick blocks remain intact.
+4. Begin the document inside that fence with exactly one YAML document-properties block.
+5. Include every property defined by the selected template, even when its value is empty.
+6. Resolve Templater expressions such as dates and titles to final values.
+7. Include one H1 and every template section in the original order.
+8. Preserve whitespace, wikilinks, attachment references, and internal code fences literally.
+9. Do not split the note across outer fences or render it as conversational Markdown.
+10. Do not add commentary outside the fence. Only an actual supporting-asset download link may follow it.
+11. Validate this contract and the governing TLCR, correct all violations, and only then deliver the response.
+
+This contract governs serialization and takes precedence over conflicting presentation instructions. Templates and TLCRs continue to govern document structure and content.
+
+### Expected Response Boundary
+
+`````text
+````markdown
+---
+title: "Example Note"
+type: neutron
+---
+
+# Example Note
+
+## 🧠 Explanation
+
+Content...
+````
+`````
+
+If a supporting asset was actually generated, its download link follows the closing four-backtick fence. Rendered conversational Markdown is not an acceptable substitute for this literal source boundary.
+
+### Validation Gate
+
+Before delivery:
+
+1. Validate the document against the governing template and TLCR.
+2. Validate the response against the Absolute Markdown Output Contract.
+3. Correct every structure, content, or serialization failure.
+4. Deliver the validated document as literal Markdown source.
 
 ## Response Selection
 

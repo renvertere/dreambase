@@ -51,7 +51,7 @@ To keep Dreambase clean and useful, please follow these guidelines when contribu
 - **Prompt-Driven** → Every template should have (or be compatible with) an accompanying prompt.
 - **Consistency** → Use the same markdown style across all templates.
 - **Automation-Ready** → Avoid loose formatting. Notes must be LLM-parseable and Git-friendly.
-- **Complete Documents** → Prompt-backed responses must include document properties and the entire Markdown document.
+- **Complete Documents** → Prompt-backed responses must include document properties and the entire note as literal source inside one outer `markdown` fence.
 - **Obsidian-Only Repository** → Do not add standalone scripts, application code, build tooling, or runtime dependencies. The documented `makeobsvault` user helper is intentionally retained in `README.md`.
 
 

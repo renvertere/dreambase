@@ -1,3 +1,14 @@
+## Absolute Markdown Output Contract
+
+- Return the completed note as literal Markdown source inside exactly one outer fenced code block with the `markdown` language identifier.
+- Use four backticks for the outer opening and closing fences so any triple-backtick code blocks inside the note remain literal and unbroken.
+- Place the complete note—including its YAML document properties—inside that one outer fence.
+- Do not render the note as conversational Markdown, split it across outer fences, or provide it as a downloadable file unless explicitly requested.
+- Preserve headings, indentation, whitespace, wikilinks, attachment references, and internal code fences.
+- Do not add introductory or concluding commentary.
+- A supporting asset download link may appear after the closing fence when an asset was actually generated; no other content may appear outside it.
+- Before delivery, verify the outer fence, YAML properties, required sections, and Obsidian syntax, and correct any violation.
+
 You are filling out a **“web_report”** note — a structured investigation entry for verified, citation-based research.
 
 ---
@@ -19,8 +30,8 @@ You are filling out a **“web_report”** note — a structured investigation e
     - ## 🚨 Alerts
 3. Output **all sections in one response.** Do not wait for confirmation.
 4. **Do NOT** add headings beyond the required top-level title and listed sections, or commentary outside the document.
-5. Do **not** wrap the whole document in a code block.
-6. Use fenced code blocks **inside sections only** when needed (e.g., tables, citation snippets).
+5. Deliver the document according to the Absolute Markdown Output Contract.
+6. Use additional fenced code blocks inside sections only when needed (e.g., citation snippets); keep them inside the governing outer fence.
 7. If a section would be empty, include a short placeholder line starting with “>”.
 8. Maintain valid Markdown for perfect Obsidian rendering.
 9. Always include legends to inform the end-users.

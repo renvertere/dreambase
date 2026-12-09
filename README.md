@@ -41,7 +41,7 @@ Use **Neutron** for intuitive understanding and **Atom** for technical depth.
 
 ## Output Standard
 
-Every prompt-backed response must be one complete Obsidian-compatible Markdown document. It must begin with exactly one YAML properties block, preserve every template property and section, resolve Templater expressions, and contain no surrounding commentary or outer code fence.
+Every prompt-backed response must deliver one complete Obsidian-compatible document as literal source inside exactly one outer fenced `markdown` block. The YAML properties and complete note stay inside that boundary; only an actual supporting-asset download link may appear after it.
 
 ## Documentation
 

@@ -37,4 +37,4 @@ Each TLCR entry combines the canonical prompt and its matching template into one
 
 ## Required Response Format
 
-Every generated response must be a complete, standalone Markdown document beginning with exactly one YAML document-properties block. All properties and sections from the selected template must be retained, even when a value is empty.
+Every generated response must place one complete document inside exactly one four-backtick outer `markdown` fence. The literal note inside must begin with YAML document properties and retain every template property and section. Only an actual supporting-asset download link may appear after the closing fence.

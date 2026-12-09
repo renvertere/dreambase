@@ -38,6 +38,7 @@ Every template-specific prompt must require the LLM to:
 2. Begin with exactly one YAML document-properties block.
 3. Preserve every property and section from its template.
 4. Resolve Templater expressions instead of returning template code.
-5. Avoid an outer code fence and surrounding commentary.
+5. Deliver the note as literal source inside exactly one four-backtick outer `markdown` fence.
+6. Keep all YAML properties and note content inside that fence, with only actual supporting-asset download links permitted after it.
 
 When a prompt or template changes, update its matching TLCR entry in `resources/tlcr/catalogue/` and verify the mapping in [`resources/registry.yaml`](../../resources/registry.yaml).

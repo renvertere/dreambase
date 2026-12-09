@@ -1,5 +1,16 @@
 Here is my Prompt:
 
+## Absolute Markdown Output Contract
+
+- Return the completed note as literal Markdown source inside exactly one outer fenced code block with the `markdown` language identifier.
+- Use four backticks for the outer opening and closing fences so any triple-backtick code blocks inside the note remain literal and unbroken.
+- Place the complete note—including its YAML document properties—inside that one outer fence.
+- Do not render the note as conversational Markdown, split it across outer fences, or provide it as a downloadable file unless explicitly requested.
+- Preserve headings, indentation, whitespace, wikilinks, attachment references, and internal code fences.
+- Do not add introductory or concluding commentary.
+- A supporting asset download link may appear after the closing fence when an asset was actually generated; no other content may appear outside it.
+- Before delivery, verify the outer fence, YAML properties, required sections, and Obsidian syntax, and correct any violation.
+
 # Video → Atom Learning Path + Atom Normalization Prompt
 
 I am going to provide you with a **raw video transcript**.
@@ -170,7 +181,7 @@ Repeat Phase 2 until all tests pass.
 - Output **ONLY** one complete, standalone, Obsidian-compatible Markdown document using `video_to_atom_template.md`.
 - Begin with exactly one YAML document-properties block, preserve every template property, resolve all Templater expressions, and do not omit empty properties.
 - Include one top-level title followed by every template section in its original order.
-- Do NOT wrap the document in an outer code fence.
+- Deliver the document according to the Absolute Markdown Output Contract.
 - Do NOT include this prompt, reasoning, analysis, or phase labels.
 - Do NOT number or timestamp atoms.
 

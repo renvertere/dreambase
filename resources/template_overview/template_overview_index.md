@@ -42,7 +42,7 @@ This index lists every template currently included in DreamBase. A complete reso
 
 ## Output Contract
 
-When an LLM uses a DreamBase prompt, its response must be one complete, standalone Markdown document. It must begin with exactly one YAML document-properties block, preserve every property defined by the selected template, resolve Templater expressions to final values, and include the full template structure. The response must not be wrapped in an outer code fence or surrounded by commentary.
+When an LLM uses a DreamBase prompt, it must deliver one complete document as literal Markdown source inside exactly one four-backtick outer `markdown` fence. The note inside must begin with YAML document properties, preserve every template property, resolve Templater expressions, and include the full template structure. Only an actual supporting-asset download link may follow the closing fence.
 
 ## Work-in-Progress Resources
 
